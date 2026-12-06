@@ -1,0 +1,1274 @@
+Company,TypeName,Inches,Ram_GB,Weight_kg,Touchscreen,IPS_Panel,PPI,Cpu_Brand,SSD_GB,HDD_GB,Flash_GB,Hybrid_GB,Gpu_Brand,OS_Category,Price
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,128,0,0,0,Intel,MacOS,71378.6832
+Apple,Ultrabook,13.3,8,1.34,0,0,127.67794013309688,Intel Core i5,0,0,128,0,Intel,MacOS,47895.523199999996
+HP,Notebook,15.6,8,1.86,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,No OS / Others,30636.0
+Apple,Ultrabook,15.4,16,1.83,0,1,220.53462386625827,Intel Core i7,512,0,0,0,AMD,MacOS,135195.33599999998
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,256,0,0,0,Intel,MacOS,96095.80799999999
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,21312.0
+Apple,Ultrabook,15.4,16,2.04,0,1,220.53462386625827,Intel Core i7,0,0,256,0,Intel,MacOS,114017.6016
+Apple,Ultrabook,13.3,8,1.34,0,0,127.67794013309688,Intel Core i5,0,0,256,0,Intel,MacOS,61735.536
+Asus,Ultrabook,14.0,16,1.3,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Nvidia,Windows,79653.59999999999
+Acer,Ultrabook,14.0,8,1.6,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,41025.6
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,No OS / Others,20986.992
+HP,Notebook,15.6,4,1.86,0,0,141.21199808219862,Intel Core i3,0,500,0,0,Intel,No OS / Others,18381.0672
+Apple,Ultrabook,15.4,16,1.83,0,1,220.53462386625827,Intel Core i7,256,0,0,0,AMD,MacOS,130001.6016
+Dell,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,256,0,0,0,AMD,Windows,26581.391999999996
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Other Intel Processor,256,0,0,0,Intel,MacOS,67260.672
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,256,0,0,0,Intel,MacOS,80908.344
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,39693.6
+Apple,Ultrabook,15.4,16,1.83,0,1,220.53462386625827,Intel Core i7,512,0,0,0,AMD,MacOS,152274.24
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,No OS / Others,26586.719999999998
+Dell,Ultrabook,13.3,8,1.22,1,1,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,52161.119999999995
+Asus,Netbook,11.6,2,0.98,0,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,10224.432
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,53226.72
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,No OS / Others,13746.24
+Dell,2 in 1 Convertible,13.3,8,1.62,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,43636.32
+HP,Ultrabook,15.6,8,1.91,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,35111.52
+Dell,Notebook,15.6,4,2.3,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,22305.139199999998
+Apple,Ultrabook,13.3,8,1.35,0,0,127.67794013309688,Intel Core i5,0,0,128,0,Intel,MacOS,58554.72
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,42624.0
+Dell,Ultrabook,15.6,8,1.88,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,69157.44
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i5,0,1000,0,0,Nvidia,Windows,47738.88
+Chuwi,Notebook,15.6,4,1.89,0,0,141.21199808219862,Other Intel Processor,0,0,64,0,Intel,Windows,13053.067200000001
+Asus,Notebook,14.0,2,1.65,0,0,111.93520355955211,AMD Processor,0,0,32,0,AMD,Windows,10602.72
+HP,Notebook,17.3,4,2.71,0,0,127.33567457123111,AMD Processor,0,500,0,0,AMD,Windows,23389.92
+Dell,Ultrabook,13.3,16,1.2,1,0,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,99580.31999999999
+Apple,Ultrabook,13.3,8,1.35,0,0,127.67794013309688,Intel Core i5,0,0,256,0,Intel,MacOS,53173.439999999995
+Lenovo,Notebook,14.0,4,1.44,0,0,111.93520355955211,Other Intel Processor,0,0,64,0,Intel,Windows,13266.72
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Linux,19553.76
+Dell,Notebook,17.3,8,2.8,0,1,127.33567457123111,Intel Core i5,128,1000,0,0,AMD,Windows,52161.119999999995
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,26037.403199999997
+HP,Notebook,15.6,8,2.1,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,46833.119999999995
+Asus,Notebook,15.6,4,2.0,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Linux,20725.92
+Dell,Gaming,15.6,16,2.65,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,79866.72
+Asus,Notebook,15.6,8,2.3,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Nvidia,Linux,27864.9072
+Acer,Notebook,15.6,4,2.2,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,36336.96
+Dell,2 in 1 Convertible,17.3,12,2.77,1,0,127.33567457123111,Intel Core i5,0,1000,0,0,Nvidia,Windows,53226.72
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,256,0,0,0,Intel,MacOS,75604.31999999999
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,No OS / Others,19660.32
+Asus,Gaming,17.3,8,3.2,0,0,127.33567457123111,AMD Processor,256,1000,0,0,AMD,Windows,69210.72
+Dell,Notebook,15.6,4,2.3,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,34045.92
+Asus,Notebook,17.3,4,2.8,0,0,90.58340172449303,Other Intel Processor,0,1000,0,0,Nvidia,Windows,24828.48
+Lenovo,2 in 1 Convertible,10.1,4,0.69,1,1,224.17380907857276,Other Intel Processor,0,0,64,0,Intel,No OS / Others,16996.32
+Acer,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,44808.479999999996
+HP,Notebook,15.6,4,1.86,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,21231.5472
+HP,Notebook,13.3,8,1.49,0,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,58767.84
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,20459.52
+Dell,Notebook,15.6,8,2.13,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,40908.384
+HP,Notebook,15.6,4,1.91,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Intel,Windows,23389.92
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,31232.203200000004
+MSI,Gaming,17.3,16,2.43,0,0,127.33567457123111,Intel Core i7,256,2000,0,0,Nvidia,Windows,130482.72
+Asus,Notebook,15.6,4,2.0,0,0,141.21199808219862,Intel Core i3,256,0,0,0,Intel,Linux,22111.2
+Dell,Notebook,17.3,16,2.8,0,0,127.33567457123111,Intel Core i7,256,2000,0,0,AMD,Windows,69210.72
+Dell,Ultrabook,14.0,8,1.7,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,46833.119999999995
+Lenovo,Notebook,14.0,8,1.7,0,1,157.3505121487356,Intel Core i3,256,0,0,0,Intel,No OS / Others,31914.719999999998
+Asus,Notebook,14.0,8,1.4,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,50136.479999999996
+HP,Notebook,15.6,8,1.86,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,36763.2
+Asus,Ultrabook,15.6,16,1.8,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,105654.23999999999
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i3,0,500,0,0,AMD,Windows,23373.4032
+HP,Notebook,14.0,4,1.44,0,0,111.93520355955211,Other Intel Processor,32,0,0,0,Intel,Windows,12201.119999999999
+Lenovo,Notebook,15.6,4,1.9,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,29250.719999999998
+Asus,Gaming,17.3,12,3.0,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Linux,50562.72
+Microsoft,Ultrabook,13.5,4,1.252,1,0,200.84255993695703,Intel Core i5,128,0,0,0,Intel,Windows,58021.92
+Dell,Ultrabook,13.3,8,1.4,0,1,165.6321180513006,Intel Core i7,256,0,0,0,AMD,Windows,50882.4
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,46353.6
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,58341.6
+Acer,Notebook,14.0,8,2.1,0,0,111.93520355955211,Intel Core i3,0,1000,0,0,Intel,Windows,20725.92
+Asus,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,50562.72
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,0,2000,0,0,Intel,No OS / Others,27652.32
+Dell,Notebook,15.6,8,2.02,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Intel,Windows,45554.4
+Acer,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Windows,28238.399999999998
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,52054.56
+Dell,Ultrabook,15.6,8,1.88,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,58403.404800000004
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Intel Core i5,512,0,0,0,Intel,MacOS,80452.8
+HP,Notebook,14.0,8,1.63,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,45820.799999999996
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,AMD Processor,128,0,0,0,AMD,Windows,21258.719999999998
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,21045.6
+Dell,Gaming,15.6,16,2.65,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,71874.72
+HP,Ultrabook,15.6,8,1.83,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,37242.72
+HP,Notebook,15.6,8,1.96,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,31914.1872
+Asus,Gaming,15.6,16,2.2,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,77202.72
+Dell,Ultrabook,13.3,8,1.21,0,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,87858.72
+Asus,Gaming,15.6,8,2.45,0,0,141.21199808219862,AMD Processor,0,1000,0,0,AMD,Windows,37242.72
+Acer,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,36709.92
+HP,Notebook,13.3,16,1.49,0,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,63776.159999999996
+Dell,Gaming,15.6,8,2.65,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,63669.6
+Asus,Ultrabook,14.0,8,1.25,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,55890.72
+Acer,2 in 1 Convertible,13.3,8,1.5,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,45128.159999999996
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,AMD,Linux,31962.672
+Dell,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,256,0,0,0,AMD,Linux,25840.8
+Asus,Notebook,15.6,6,2.0,0,0,141.21199808219862,Intel Core i3,256,0,0,0,Nvidia,Windows,30742.559999999998
+HP,Gaming,15.6,12,2.62,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,66546.72
+HP,Notebook,15.6,8,1.91,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,38308.32
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,AMD Processor,0,500,0,0,AMD,Windows,18594.719999999998
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Linux,34472.159999999996
+HP,Ultrabook,13.3,8,1.38,0,1,165.6321180513006,Intel Core i7,256,0,0,0,Nvidia,Windows,59620.32
+Microsoft,Ultrabook,13.5,8,1.252,1,0,200.84255993695703,Intel Core i5,256,0,0,0,Intel,Windows,71395.2
+HP,Notebook,14.0,6,1.58,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Windows,35111.52
+Lenovo,Notebook,15.6,4,1.85,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,22105.872
+Asus,Ultrabook,14.0,8,1.3,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,63563.04
+MSI,Gaming,15.6,16,2.2,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,69210.72
+Lenovo,Notebook,14.0,8,1.58,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,78854.4
+Asus,Ultrabook,15.6,16,1.5,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,67239.36
+Dell,Ultrabook,13.3,8,1.23,1,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,73473.12
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,74538.72
+HP,Notebook,14.0,4,1.63,0,1,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,38468.159999999996
+Dell,Ultrabook,13.3,8,1.21,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,86793.12
+HP,2 in 1 Convertible,13.3,8,1.26,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,74538.1872
+HP,Notebook,14.0,8,1.63,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,57755.52
+Dell,Notebook,15.6,8,2.16,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,60223.98239999999
+Asus,Notebook,17.3,4,2.0,0,0,127.33567457123111,Intel Core i3,0,1000,0,0,Nvidia,Windows,30049.92
+Asus,Notebook,15.6,8,1.7,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,59567.04
+Acer,Notebook,15.6,6,2.1,1,1,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,25521.12
+MSI,Gaming,15.6,16,1.8,0,0,141.21199808219862,Intel Core i7,256,2000,0,0,Nvidia,Windows,119427.12
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,No OS / Others,33513.119999999995
+HP,Notebook,17.3,16,2.5,0,0,127.33567457123111,Intel Core i7,512,0,0,0,Nvidia,Windows,67718.88
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,AMD Processor,256,0,0,0,AMD,Windows,24029.28
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,No OS / Others,13799.519999999999
+HP,Notebook,14.0,8,1.63,0,0,157.3505121487356,Intel Core i5,0,1000,0,0,Intel,Windows,43263.36
+Asus,Notebook,14.0,4,1.65,0,0,111.93520355955211,AMD Processor,64,0,0,0,AMD,Windows,14811.307200000001
+Dell,Notebook,17.3,16,2.8,0,0,127.33567457123111,Intel Core i7,256,2000,0,0,AMD,Windows,74378.87999999999
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i5,256,0,0,0,Intel,Windows,49443.84
+Dell,Notebook,15.6,8,2.36,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,AMD,Windows,34045.3872
+Dell,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,AMD,Windows,23922.719999999998
+Acer,Ultrabook,14.0,8,1.6,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,47099.52
+Acer,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,256,0,0,0,Nvidia,Windows,30476.16
+HP,Notebook,15.6,8,2.05,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,Intel,Windows,31861.44
+HP,Notebook,14.0,8,1.63,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,52640.64
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,No OS / Others,13445.7408
+Asus,Gaming,17.3,8,3.0,0,0,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,49976.64
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,No OS / Others,26586.719999999998
+HP,Notebook,13.3,4,1.32,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,37242.72
+Acer,Notebook,17.3,4,3.0,0,1,127.33567457123111,Intel Core i3,0,1000,0,0,Nvidia,Windows,34898.4
+Lenovo,Notebook,14.0,8,1.75,0,1,157.3505121487356,Intel Core i5,256,0,0,0,AMD,Windows,59461.5456
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,No OS / Others,46300.32
+Toshiba,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,32074.559999999998
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,AMD Processor,256,0,0,0,AMD,Windows,19660.32
+Asus,Ultrabook,14.0,8,1.25,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,58554.72
+HP,Ultrabook,12.5,8,0.97,1,1,352.4651472131677,Other Intel Processor,512,0,0,0,Intel,Windows,107305.92
+Asus,Notebook,15.6,4,2.0,0,0,141.21199808219862,Other Intel Processor,0,1000,0,0,Intel,Windows,18328.32
+MSI,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,108105.12
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,23816.16
+Dell,Gaming,15.6,16,2.56,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,66560.5728
+Dell,Gaming,15.6,8,2.62,0,0,141.21199808219862,Intel Core i7,0,0,0,1000,Nvidia,Windows,47898.72
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,26533.44
+MSI,Gaming,17.3,16,2.8,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,100699.2
+HP,Ultrabook,14.0,4,1.48,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,57648.96
+HP,Notebook,15.6,6,1.91,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,32980.32
+Lenovo,2 in 1 Convertible,14.0,4,1.74,1,1,157.3505121487356,Intel Core i3,256,0,0,0,Intel,Windows,33513.119999999995
+Asus,2 in 1 Convertible,13.3,8,1.1,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,70063.2
+Dell,2 in 1 Convertible,15.6,8,1.56,1,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,55890.72
+Toshiba,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,23816.16
+Asus,Notebook,15.6,4,2.03,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,21471.84
+Acer,Notebook,17.3,4,3.0,0,1,127.33567457123111,Intel Core i5,256,0,0,0,Nvidia,Windows,42890.4
+Dell,Notebook,15.6,8,2.13,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,38787.84
+Lenovo,Gaming,15.6,16,2.5,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,57489.119999999995
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,18541.44
+MSI,Gaming,15.6,16,2.4,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,95850.72
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,19367.812799999996
+Dell,Gaming,15.6,8,2.56,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,56502.907199999994
+Acer,Notebook,17.3,8,3.0,0,1,127.33567457123111,Intel Core i5,256,0,0,0,Nvidia,Windows,45501.119999999995
+HP,Notebook,13.3,4,1.49,0,1,165.6321180513006,Intel Core i5,0,500,0,0,Intel,Windows,40173.119999999995
+Huawei,Ultrabook,13.0,8,1.05,0,1,199.69207064108247,Intel Core i5,256,0,0,0,Intel,Windows,71874.72
+HP,Notebook,17.3,6,2.71,0,1,127.33567457123111,Intel Core i5,0,2000,0,0,AMD,Windows,37242.72
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,No OS / Others,16463.52
+Toshiba,Notebook,15.6,4,2.0,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,26053.92
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i5,256,0,0,0,Nvidia,Windows,49177.439999999995
+Dell,Notebook,15.6,8,2.3,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,24455.52
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,23922.719999999998
+MSI,Gaming,18.4,32,4.4,0,0,119.7232157653423,Intel Core i7,512,1000,0,0,Nvidia,Windows,149130.72
+Lenovo,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,AMD,Windows,43316.64
+HP,2 in 1 Convertible,13.3,8,1.29,1,1,331.2642361026012,Intel Core i5,256,0,0,0,Intel,Windows,79866.72
+Dell,Notebook,15.6,16,2.02,0,0,141.21199808219862,Intel Core i7,256,2000,0,0,AMD,Linux,55890.72
+Dell,Ultrabook,13.3,8,1.23,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,74538.72
+Lenovo,2 in 1 Convertible,13.9,16,1.4,1,1,316.96506044349616,Intel Core i7,512,0,0,0,Intel,Windows,98514.72
+Toshiba,Notebook,15.6,8,2.0,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,42251.04
+Xiaomi,Notebook,15.6,8,1.95,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,No OS / Others,63882.72
+Dell,Notebook,17.3,16,2.77,1,0,127.33567457123111,Intel Core i7,512,0,0,0,Nvidia,Windows,82530.72
+Dell,Notebook,15.6,16,2.06,1,0,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,127712.15999999999
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,No OS / Others,41505.119999999995
+Acer,Ultrabook,13.3,8,1.12,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,52693.92
+Dell,Notebook,17.3,8,2.8,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,AMD,Windows,57808.799999999996
+Lenovo,2 in 1 Convertible,14.0,16,1.42,1,0,209.8006828649808,Intel Core i7,1000,0,0,0,Intel,Windows,150462.72
+Vero,Notebook,14.0,4,1.3,0,1,157.3505121487356,Other Intel Processor,0,0,32,0,Intel,Windows,13852.8
+Xiaomi,Ultrabook,13.3,8,1.3,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Nvidia,No OS / Others,53274.67199999999
+Lenovo,Notebook,17.3,8,2.8,0,0,106.11306214269258,Intel Core i5,256,0,0,0,Nvidia,No OS / Others,37189.439999999995
+Dell,2 in 1 Convertible,13.3,8,1.62,1,1,165.6321180513006,Intel Core i7,0,1000,0,0,Intel,Windows,44701.92
+HP,Notebook,17.3,8,2.5,0,1,127.33567457123111,Intel Core i5,0,1000,0,0,Nvidia,Windows,48697.92
+Razer,Gaming,17.3,32,3.49,1,0,254.67134914246222,Intel Core i7,1000,0,0,0,Nvidia,Windows,324954.72
+HP,Notebook,13.3,8,1.49,0,0,165.6321180513006,Intel Core i5,512,0,0,0,Intel,Windows,51095.52
+HP,Gaming,17.3,16,3.35,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,73473.12
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,55677.6
+Dell,Gaming,15.6,16,2.65,0,1,282.42399616439724,Intel Core i7,512,1000,0,0,Nvidia,Windows,98301.59999999999
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,26267.039999999997
+Acer,Notebook,15.6,8,2.23,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,39533.76
+Lenovo,Gaming,15.6,16,3.2,0,1,141.21199808219862,Intel Core i7,512,1000,0,0,Nvidia,Windows,93186.72
+Dell,Workstation,15.6,16,2.8,0,0,282.42399616439724,Other Intel Processor,256,1000,0,0,Nvidia,Windows,162770.4
+Lenovo,Gaming,15.6,16,2.4,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,No OS / Others,74485.44
+Dell,Notebook,15.6,6,2.3,1,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,23389.92
+Dell,Ultrabook,13.3,8,1.21,1,1,331.2642361026012,Intel Core i7,256,0,0,0,Intel,Windows,103842.72
+Dell,Ultrabook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,77202.72
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,31808.16
+Acer,Notebook,15.6,8,2.4,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Linux,41505.119999999995
+Asus,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,74964.95999999999
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i3,0,500,0,0,Intel,No OS / Others,18594.719999999998
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,No OS / Others,29250.719999999998
+Huawei,Ultrabook,13.0,8,1.05,0,1,199.69207064108247,Intel Core i7,512,0,0,0,Intel,Windows,79866.72
+Dell,Ultrabook,13.3,8,1.4,0,1,165.6321180513006,Intel Core i7,256,0,0,0,AMD,Windows,49650.566399999996
+Lenovo,Notebook,17.3,8,2.8,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,Nvidia,No OS / Others,31381.92
+HP,Notebook,14.0,8,1.63,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,54931.68
+Dell,Ultrabook,14.0,8,1.6,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,61218.72
+Dell,2 in 1 Convertible,13.3,16,1.62,1,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,68145.12
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Linux,36089.208
+Lenovo,2 in 1 Convertible,14.0,8,1.74,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,47898.72
+Toshiba,Ultrabook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,72620.64
+HP,Notebook,15.6,8,2.1,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,42304.32
+Dell,Gaming,17.3,16,4.42,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,130873.7952
+Acer,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,44328.96
+Dell,Notebook,15.6,16,2.3,1,0,141.21199808219862,Intel Core i7,0,1000,0,0,AMD,Windows,45768.0528
+Asus,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,40972.32
+Asus,Notebook,17.3,8,2.69,0,0,127.33567457123111,Intel Core i5,256,500,0,0,Nvidia,Windows,47472.479999999996
+HP,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,AMD,Windows,67612.31999999999
+Asus,Notebook,15.6,4,2.37,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,21258.1872
+HP,Notebook,15.6,4,2.1,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,17582.399999999998
+Lenovo,Gaming,15.6,16,3.2,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,79866.72
+Dell,Notebook,14.0,8,1.6,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,45767.52
+Acer,2 in 1 Convertible,13.3,8,1.6,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,36709.92
+Dell,Notebook,15.6,16,2.36,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Linux,47898.72
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Linux,20779.2
+Asus,Notebook,15.6,4,2.2,0,0,141.21199808219862,AMD Processor,128,1000,0,0,AMD,Windows,30636.0
+Asus,Gaming,17.3,32,4.7,0,0,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,207259.19999999998
+Acer,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,45074.88
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,31381.92
+Asus,Notebook,17.3,8,2.1,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,61005.6
+Asus,Notebook,17.3,8,2.69,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,No OS / Others,47365.92
+Dell,Gaming,15.6,8,2.56,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,46833.119999999995
+Lenovo,2 in 1 Convertible,13.9,8,1.38,1,1,158.48253022174808,Intel Core i7,256,0,0,0,Intel,Windows,57489.119999999995
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,128,2000,0,0,AMD,Windows,52480.799999999996
+HP,Notebook,15.6,8,2.04,1,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,29783.52
+Asus,Gaming,17.3,16,3.6,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,159786.72
+HP,Notebook,13.3,4,1.49,0,1,165.6321180513006,Intel Core i5,0,500,0,0,Intel,Windows,35964.0
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,512,0,0,0,Intel,MacOS,108691.2
+Dell,2 in 1 Convertible,15.6,8,2.08,1,1,141.21199808219862,Intel Core i7,0,1000,0,0,Intel,Windows,43636.32
+Asus,Gaming,17.3,16,4.3,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,95850.72
+Asus,Notebook,15.6,4,1.68,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,24988.32
+Lenovo,2 in 1 Convertible,13.9,8,1.37,1,1,158.48253022174808,Intel Core i7,512,0,0,0,Intel,Windows,98514.72
+Acer,Notebook,17.3,4,3.0,0,1,127.33567457123111,Intel Core i3,256,0,0,0,Nvidia,Windows,37402.56
+Dell,Ultrabook,13.3,8,1.41,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,50562.72
+HP,Notebook,15.6,8,1.91,0,0,100.45466986113651,AMD Processor,128,0,0,0,AMD,Windows,23757.552
+HP,Notebook,17.3,16,2.9,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,56423.52
+MSI,Gaming,17.3,16,4.14,0,0,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,133146.72
+Lenovo,2 in 1 Convertible,15.6,8,2.0,1,1,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,90522.72
+Dell,Notebook,17.3,8,2.8,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,AMD,Windows,60845.759999999995
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,256,0,0,0,Intel,No OS / Others,23656.32
+HP,Notebook,15.6,4,2.1,0,1,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,38468.159999999996
+Dell,Notebook,15.6,4,2.18,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,35004.96
+Dell,Notebook,15.6,8,2.24,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Windows,30103.199999999997
+Dell,2 in 1 Convertible,15.6,8,2.67,1,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,42570.72
+Asus,2 in 1 Convertible,13.3,8,1.1,1,0,165.6321180513006,Intel Core i7,1024,0,0,0,Intel,Windows,79866.72
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,No OS / Others,24881.76
+HP,Notebook,17.3,8,2.5,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,54239.04
+Lenovo,Notebook,15.6,8,2.05,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,46886.4
+Apple,Ultrabook,13.3,8,1.37,0,1,226.98300468106115,Intel Core i5,512,0,0,0,Intel,MacOS,104370.192
+Asus,Gaming,17.3,16,3.2,0,0,127.33567457123111,AMD Processor,256,1000,0,0,AMD,Windows,82530.72
+Dell,Notebook,15.6,8,2.14,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Linux,39164.5296
+Lenovo,2 in 1 Convertible,14.0,16,1.36,1,0,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,133146.72
+Toshiba,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i7,0,500,0,0,Nvidia,Windows,43263.36
+Dell,Notebook,15.6,12,2.3,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,Intel,Windows,37992.3696
+Dell,Notebook,17.3,8,2.8,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,AMD,Linux,58554.72
+Acer,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,39693.6
+Lenovo,Notebook,17.3,4,2.8,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,Intel,Windows,26053.92
+Lenovo,Notebook,17.3,8,2.8,0,0,127.33567457123111,Intel Core i7,0,2000,0,0,Nvidia,No OS / Others,45234.72
+Lenovo,Notebook,17.3,6,2.8,0,0,106.11306214269258,Intel Core i7,128,1000,0,0,Nvidia,Windows,45767.52
+Dell,Notebook,15.6,4,2.25,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,AMD,Linux,22803.84
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,44169.119999999995
+Lenovo,Notebook,15.6,6,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,30849.12
+Acer,Notebook,15.6,8,3.0,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,50669.28
+Acer,Notebook,15.6,12,2.15,1,1,141.21199808219862,Intel Core i7,0,1000,0,0,Intel,Windows,35111.52
+Lenovo,Notebook,15.6,8,1.95,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,58448.159999999996
+Asus,Ultrabook,15.6,8,1.7,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,52054.56
+Lenovo,Gaming,15.6,16,2.5,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,62817.119999999995
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,No OS / Others,35112.0528
+Acer,Notebook,15.6,2,2.19,0,0,100.45466986113651,Other Intel Processor,16,0,0,0,Intel,No OS / Others,10602.72
+Asus,Gaming,17.3,8,3.0,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,63243.36
+HP,Notebook,17.3,8,2.54,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,Intel,Windows,26053.92
+Dell,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,97449.12
+Lenovo,Notebook,15.6,8,2.05,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,39373.92
+Lenovo,Gaming,15.6,8,3.2,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,69210.72
+Acer,Notebook,15.6,8,2.5,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Linux,52161.119999999995
+Dell,Workstation,17.3,16,3.42,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,153705.3408
+Lenovo,Notebook,15.6,6,2.4,0,0,141.21199808219862,AMD Processor,0,1000,0,0,AMD,Windows,26586.719999999998
+Asus,Ultrabook,15.6,16,1.63,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,78215.04
+Asus,Notebook,14.0,4,1.3,0,0,111.93520355955211,Intel Core i3,128,0,0,0,Intel,Windows,27119.52
+Asus,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,113060.15999999999
+Lenovo,Notebook,17.3,6,2.8,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,Nvidia,Windows,34578.72
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i5,0,2000,0,0,Nvidia,No OS / Others,29250.719999999998
+Asus,Gaming,15.6,8,2.5,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,67399.2
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,No OS / Others,19180.267200000002
+HP,2 in 1 Convertible,13.3,16,1.28,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,105228.0
+Toshiba,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,55571.04
+Lenovo,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,43636.32
+HP,Notebook,15.6,4,1.86,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,24988.32
+Lenovo,Notebook,13.3,8,1.1,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,53226.72
+Dell,Ultrabook,13.3,16,1.21,1,1,331.2642361026012,Intel Core i7,1000,0,0,0,Intel,Windows,133146.72
+MSI,Gaming,15.6,16,2.8,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,111834.72
+Acer,Notebook,15.6,8,2.23,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,24988.32
+Asus,2 in 1 Convertible,11.6,2,1.1,1,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,14652.0
+Dell,Notebook,15.6,8,2.33,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,AMD,Windows,44968.32
+HP,2 in 1 Convertible,13.3,16,1.29,1,1,331.2642361026012,Intel Core i7,1000,0,0,0,Intel,Windows,130482.72
+Lenovo,Notebook,13.3,4,1.45,0,0,117.82653006268643,Other Intel Processor,0,0,16,0,Intel,No OS / Others,24503.471999999998
+HP,Notebook,14.0,8,1.95,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,52214.4
+Acer,Notebook,11.6,4,1.4,0,0,135.0942111925629,Other Intel Processor,0,0,128,0,Intel,Windows,25840.8
+HP,Notebook,14.0,8,1.48,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,68837.76
+Lenovo,Notebook,17.3,4,2.79,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,Nvidia,Windows,31381.92
+Asus,Notebook,14.0,8,2.0,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,58288.32
+HP,Notebook,15.6,8,2.1,0,1,100.45466986113651,Intel Core i7,0,1000,0,0,Intel,Windows,48058.56
+Acer,Notebook,15.6,8,2.2,0,0,100.45466986113651,AMD Processor,256,0,0,0,AMD,Windows,35111.52
+Lenovo,Notebook,14.0,4,1.44,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,15557.76
+Acer,Notebook,15.6,6,2.23,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,29250.719999999998
+Asus,Ultrabook,15.6,8,1.7,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,55938.672
+HP,Ultrabook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,71128.8
+Dell,Notebook,15.6,32,2.06,1,0,282.42399616439724,Intel Core i7,1000,0,0,0,Nvidia,Windows,140605.91999999998
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,63882.72
+Toshiba,Notebook,15.6,8,2.0,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,50243.04
+Asus,Notebook,14.0,8,2.0,0,0,157.3505121487356,Intel Core i7,256,1000,0,0,Intel,Windows,71075.52
+Lenovo,Notebook,15.6,4,1.85,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,23922.719999999998
+Asus,Gaming,15.6,8,2.5,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,53226.72
+HP,Notebook,14.0,8,1.48,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,67559.04
+Dell,Ultrabook,15.6,8,1.9,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,55890.72
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,60952.32
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Linux,14651.467200000001
+Dell,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,60885.72
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Linux,14646.671999999999
+Lenovo,Notebook,15.6,12,2.2,0,0,141.21199808219862,AMD Processor,0,2000,0,0,AMD,Windows,47898.72
+HP,Notebook,15.6,8,2.1,0,1,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Windows,38148.479999999996
+Lenovo,2 in 1 Convertible,13.9,16,1.4,1,1,316.96506044349616,Intel Core i7,512,0,0,0,Intel,Windows,111834.72
+Dell,Ultrabook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,84129.12
+Lenovo,Gaming,15.6,16,2.4,0,1,141.21199808219862,Intel Core i7,256,2000,0,0,Nvidia,Windows,60153.119999999995
+HP,Notebook,14.0,2,1.44,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,14865.119999999999
+Dell,Ultrabook,15.6,16,1.88,0,0,141.21199808219862,Intel Core i7,768,0,0,0,Intel,Windows,85672.1088
+Asus,2 in 1 Convertible,11.6,4,1.5,1,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,19980.0
+Dell,Ultrabook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Windows,35324.64
+Dell,Notebook,15.6,16,2.06,1,0,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,108020.9376
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,69477.12
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,75071.52
+HP,Workstation,15.6,8,2.6,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,92615.0256
+Toshiba,Notebook,15.6,16,2.4,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,74751.84
+Dell,Notebook,15.6,8,2.02,0,0,141.21199808219862,Intel Core i7,128,2000,0,0,AMD,Windows,51729.55199999999
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,No OS / Others,17155.627200000003
+Dell,Gaming,15.6,8,2.65,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,53226.72
+Dell,Notebook,15.6,8,2.36,1,0,100.45466986113651,Intel Core i5,0,2000,0,0,Intel,Windows,29696.6736
+Dell,Notebook,14.0,8,1.36,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,76030.56
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,23389.92
+Asus,Notebook,14.0,8,2.0,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,50349.6
+Lenovo,Notebook,17.3,6,2.8,0,0,106.11306214269258,Intel Core i5,128,1000,0,0,Nvidia,Windows,38308.32
+HP,Notebook,15.6,8,1.86,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,34045.92
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i3,256,0,0,0,Nvidia,No OS / Others,26586.719999999998
+HP,Notebook,15.6,8,2.04,0,0,100.45466986113651,Other Intel Processor,0,2000,0,0,Intel,Windows,20725.92
+Dell,Notebook,17.3,8,2.8,0,0,127.33567457123111,Intel Core i5,128,1000,0,0,AMD,Windows,57808.799999999996
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,No OS / Others,43103.52
+Dell,Notebook,15.6,8,2.33,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,47898.72
+HP,Ultrabook,14.0,8,1.36,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,93240.0
+Asus,2 in 1 Convertible,15.6,12,2.26,1,0,141.21199808219862,Intel Core i7,512,2000,0,0,Nvidia,Windows,58554.72
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,AMD Processor,128,0,0,0,AMD,Windows,22697.28
+Asus,Gaming,17.3,16,3.25,0,1,127.33567457123111,AMD Processor,256,1000,0,0,AMD,Windows,117162.72
+Lenovo,Notebook,17.3,4,2.6,0,0,106.11306214269258,AMD Processor,128,0,0,0,AMD,Windows,26053.92
+Dell,2 in 1 Convertible,13.3,8,1.62,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,46300.85279999999
+HP,Notebook,15.6,4,1.91,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,26053.3872
+Lenovo,Netbook,11.6,4,1.59,0,1,135.0942111925629,Other Intel Processor,128,0,0,0,Intel,Windows,29463.84
+Dell,Notebook,15.6,4,1.8,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,16463.52
+Asus,Notebook,14.0,4,1.5,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,15238.08
+Acer,Notebook,15.6,8,2.4,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Linux,45074.88
+HP,Gaming,17.3,8,3.35,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,63456.479999999996
+Lenovo,Notebook,15.6,4,1.85,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Intel,No OS / Others,21498.48
+Asus,Gaming,15.6,8,2.3,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,88178.4
+Lenovo,Notebook,14.0,8,1.5,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Windows,58554.72
+Asus,Ultrabook,13.3,16,1.1,1,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,93181.392
+Lenovo,Ultrabook,14.0,8,1.13,0,1,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,121584.95999999999
+Lenovo,Notebook,13.3,4,1.5,0,1,165.6321180513006,Intel Core i3,128,0,0,0,Intel,Windows,29250.719999999998
+Dell,Workstation,15.6,8,2.23,0,0,141.21199808219862,Intel Core i5,0,500,0,0,AMD,Windows,72940.31999999999
+Dell,Workstation,15.6,8,2.0,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,113752.8
+Lenovo,2 in 1 Convertible,14.0,16,1.42,1,0,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,133679.52
+Asus,Gaming,17.3,8,3.0,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,55357.92
+Asus,Gaming,17.3,16,3.0,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,84768.48
+Acer,Notebook,15.6,12,2.2,0,1,100.45466986113651,Intel Core i5,0,1000,0,0,Nvidia,Windows,36975.7872
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,71874.72
+Dell,Notebook,15.6,8,2.33,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Linux,41498.1936
+HP,Ultrabook,15.6,4,1.91,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,26586.719999999998
+Lenovo,Notebook,15.6,8,2.1,0,1,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,65510.9568
+Lenovo,Notebook,14.0,8,1.9,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,49976.64
+Dell,Workstation,15.6,8,1.78,1,0,282.42399616439724,Intel Core i7,256,0,0,0,Nvidia,Windows,144495.36
+Lenovo,Ultrabook,14.0,16,1.13,0,1,209.8006828649808,Intel Core i7,1000,0,0,0,Intel,Windows,139860.0
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,16303.68
+Asus,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,81465.12
+Lenovo,Notebook,15.6,8,2.1,0,1,141.21199808219862,Intel Core i5,256,1000,0,0,AMD,Windows,60978.96
+Acer,Notebook,15.6,8,2.5,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Linux,46833.119999999995
+MSI,Gaming,17.3,16,2.8,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,119826.72
+Asus,Ultrabook,14.0,8,1.1,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,99793.44
+Toshiba,Ultrabook,13.3,16,1.2,0,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,93080.16
+Dell,Ultrabook,14.0,8,1.36,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,89510.4
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,500,0,0,Intel,Windows,21791.52
+Lenovo,Notebook,11.6,2,1.15,0,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,16221.096
+Lenovo,Workstation,15.6,8,2.67,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,102564.0
+Lenovo,Ultrabook,14.0,8,1.7,0,1,209.8006828649808,Intel Core i7,512,0,0,0,Nvidia,Windows,103523.04
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,AMD,Windows,24988.32
+Acer,2 in 1 Convertible,13.3,8,1.6,1,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,42038.4528
+Asus,2 in 1 Convertible,13.3,8,1.27,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,49443.84
+Dell,Notebook,15.6,4,2.3,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Linux,31909.391999999996
+Dell,Notebook,13.3,4,1.65,0,0,117.82653006268643,Intel Core i3,128,0,0,0,Intel,Windows,36709.92
+HP,Ultrabook,14.0,8,1.43,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,79920.0
+Dell,Notebook,15.6,8,2.14,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,28768.536
+Lenovo,Ultrabook,14.0,8,1.75,0,1,157.3505121487356,Intel Core i7,256,0,0,0,AMD,Windows,64755.44640000001
+Lenovo,2 in 1 Convertible,15.6,16,2.0,1,1,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,101178.72
+Chuwi,Notebook,12.3,6,1.4,0,1,267.3384360344031,Other Intel Processor,0,0,64,0,Intel,Windows,23922.719999999998
+HP,Notebook,15.6,8,2.31,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,76030.56
+Asus,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Linux,31808.16
+Dell,Gaming,17.3,16,4.42,0,1,169.78089942830815,Intel Core i7,256,1000,0,0,Nvidia,Windows,149130.72
+Dell,Gaming,15.6,8,2.62,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,61751.52
+Dell,Notebook,15.6,8,2.02,0,0,141.21199808219862,Intel Core i7,256,2000,0,0,AMD,Windows,60867.072
+Dell,Ultrabook,14.0,8,1.6,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Linux,58554.72
+HP,Gaming,17.3,12,3.35,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,106506.72
+Mediacom,2 in 1 Convertible,11.6,4,1.16,1,1,189.90579052433606,Other Intel Processor,32,0,0,0,Intel,Windows,15930.72
+Samsung,Netbook,11.6,4,1.15,0,0,135.0942111925629,Other Intel Processor,0,0,16,0,Intel,No OS / Others,14332.32
+Lenovo,Notebook,13.3,8,1.4,0,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,53812.799999999996
+Lenovo,Notebook,14.0,4,1.7,0,1,157.3505121487356,Intel Core i3,128,0,0,0,Intel,Windows,31914.719999999998
+Lenovo,Workstation,15.6,16,2.3,0,1,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,130269.59999999999
+Lenovo,Notebook,15.6,16,2.5,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,130482.72
+Asus,Gaming,17.3,8,3.2,0,0,127.33567457123111,AMD Processor,256,1000,0,0,AMD,Windows,90309.59999999999
+HP,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,18488.16
+Google,Ultrabook,12.3,16,1.1,1,0,234.50740003017813,Intel Core i7,512,0,0,0,Intel,No OS / Others,117162.72
+Lenovo,Ultrabook,14.0,24,1.32,0,0,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,126912.95999999999
+Asus,Notebook,15.6,4,2.0,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Linux,29783.52
+Lenovo,Notebook,17.3,8,2.8,0,0,106.11306214269258,AMD Processor,0,1000,0,0,AMD,Windows,27652.32
+Dell,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,39906.72
+Lenovo,Ultrabook,12.5,8,1.36,0,1,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,76137.12
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Other Intel Processor,128,0,0,0,Intel,Windows,18594.719999999998
+HP,Gaming,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,58554.72
+Dell,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Windows,62817.119999999995
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Linux,23539.104
+Dell,Workstation,15.6,8,2.23,0,0,141.21199808219862,Other Intel Processor,0,1000,64,0,Nvidia,Windows,106187.04
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,54757.987199999996
+Microsoft,Ultrabook,13.5,16,1.25,1,0,200.84255993695703,Intel Core i7,512,0,0,0,Intel,Windows,137941.91999999998
+HP,Notebook,15.6,8,1.91,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,31381.92
+Dell,Workstation,15.6,16,2.17,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,105228.0
+HP,Workstation,15.6,8,2.31,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,81731.52
+Lenovo,Notebook,14.0,8,1.65,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,71661.59999999999
+Dell,Notebook,15.6,8,2.36,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,AMD,Windows,52161.119999999995
+Dell,2 in 1 Convertible,11.6,4,1.47,1,0,135.0942111925629,Other Intel Processor,0,500,0,0,Intel,Windows,25521.12
+Dell,Notebook,17.3,8,4.42,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,109010.87999999999
+Microsoft,Ultrabook,13.5,4,1.252,1,0,200.84255993695703,Other Intel Processor,128,0,0,0,Intel,Windows,52693.92
+Microsoft,Ultrabook,13.5,8,1.25,1,0,200.84255993695703,Intel Core i7,256,0,0,0,Intel,Windows,95850.72
+HP,Notebook,17.3,8,2.5,0,0,106.11306214269258,Intel Core i3,256,0,0,0,Intel,Windows,34093.871999999996
+Acer,Notebook,15.6,4,2.23,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Windows,28984.32
+Acer,Netbook,11.6,4,1.4,0,0,135.0942111925629,Other Intel Processor,128,0,0,0,Intel,Windows,23176.8
+Asus,Notebook,15.6,8,2.37,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,39906.72
+Lenovo,Notebook,14.0,8,1.5,0,1,157.3505121487356,Intel Core i7,512,0,0,0,AMD,No OS / Others,42570.72
+Lenovo,Notebook,15.6,8,2.67,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,111355.2
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,16197.119999999999
+Acer,Notebook,15.6,4,2.2,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Nvidia,Windows,24988.32
+Dell,Notebook,15.6,8,2.02,0,0,141.21199808219862,Intel Core i5,0,2000,0,0,AMD,Windows,40439.52
+HP,Gaming,17.3,12,3.78,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,90522.72
+Lenovo,Ultrabook,14.0,12,1.4,0,1,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,98994.23999999999
+HP,2 in 1 Convertible,13.3,8,1.29,1,1,331.2642361026012,Intel Core i7,512,0,0,0,Intel,Windows,106506.72
+HP,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,0,500,0,0,AMD,Windows,61485.119999999995
+Google,Ultrabook,12.3,8,1.1,1,0,234.50740003017813,Intel Core i5,128,0,0,0,Intel,No OS / Others,67932.0
+Dell,Ultrabook,13.3,8,1.42,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,98133.768
+Asus,Notebook,15.6,12,2.06,0,1,282.42399616439724,Intel Core i7,128,1000,0,0,Intel,Windows,69210.72
+Dell,Notebook,14.0,8,1.79,0,0,111.93520355955211,Intel Core i3,128,0,0,0,Intel,Windows,39427.2
+Dell,Workstation,15.6,8,1.78,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,128298.23999999999
+Lenovo,Notebook,14.0,8,1.7,0,0,157.3505121487356,Intel Core i5,180,0,0,0,Intel,Windows,72673.92
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Windows,35964.0
+Toshiba,Notebook,13.3,8,1.05,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,89084.16
+Dell,Notebook,15.6,8,2.16,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,67239.36
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,31254.048
+HP,Notebook,13.3,4,1.49,0,1,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,38681.28
+Chuwi,Notebook,15.6,4,1.89,0,0,141.21199808219862,Other Intel Processor,0,0,64,0,Intel,Windows,13261.392000000002
+Lenovo,Notebook,15.6,4,2.3,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,30103.199999999997
+Lenovo,Notebook,14.0,8,1.75,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,55890.72
+Dell,Workstation,15.6,16,2.17,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,124568.64
+Dell,Notebook,15.6,16,2.06,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,101178.72
+Lenovo,Ultrabook,12.5,16,1.36,0,1,176.23257360658386,Intel Core i7,512,0,0,0,Intel,Windows,95797.44
+Asus,Ultrabook,12.5,16,0.91,0,0,176.23257360658386,Intel Core i7,512,0,0,0,Intel,Windows,103896.0
+Lenovo,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,53918.82719999999
+Toshiba,Ultrabook,13.3,32,1.05,1,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,149130.72
+Asus,Gaming,15.6,8,1.99,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,71928.0
+Acer,Notebook,15.6,8,2.2,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,30849.12
+Asus,Gaming,17.3,24,4.33,1,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,67612.31999999999
+Lenovo,Ultrabook,12.5,8,1.3,0,1,125.36742798669837,Intel Core i5,180,0,0,0,Intel,Windows,58554.72
+Lenovo,Notebook,15.6,8,2.17,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,47893.39199999999
+HP,Notebook,14.0,8,1.48,0,0,157.3505121487356,Intel Core i7,1000,0,0,0,Intel,Windows,93186.72
+Lenovo,Notebook,13.3,8,1.4,0,1,165.6321180513006,Intel Core i3,256,0,0,0,Intel,Windows,50562.72
+Lenovo,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,48538.08
+Asus,Netbook,11.6,4,1.2,0,0,135.0942111925629,Other Intel Processor,0,0,64,0,Intel,Windows,18115.2
+HP,Notebook,15.6,8,1.91,0,0,100.45466986113651,Intel Core i5,256,0,0,0,AMD,Windows,32979.7872
+Lenovo,2 in 1 Convertible,13.9,8,1.4,1,1,158.48253022174808,Intel Core i5,256,0,0,0,Intel,Windows,85194.72
+Lenovo,Notebook,14.0,4,2.1,0,0,111.93520355955211,Other Intel Processor,0,500,0,0,Intel,Windows,15930.72
+Lenovo,Netbook,11.6,4,1.25,0,0,135.0942111925629,Other Intel Processor,16,0,0,0,Intel,No OS / Others,14119.199999999999
+Lenovo,Notebook,13.3,8,1.44,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,50562.72
+Asus,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Intel,Windows,65214.72
+Acer,Notebook,15.6,4,2.2,0,1,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,32660.64
+HP,Ultrabook,13.3,8,1.34,0,1,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,70489.44
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,No OS / Others,61218.72
+Dell,Ultrabook,13.3,8,1.29,1,1,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,47898.72
+Acer,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i7,0,500,0,0,Nvidia,Windows,34045.92
+Dell,Notebook,15.6,8,2.18,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,44542.08
+Dell,Notebook,15.6,16,2.2,0,0,141.21199808219862,Intel Core i7,256,2000,0,0,AMD,Windows,64961.10719999999
+Xiaomi,Notebook,15.6,16,1.95,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,No OS / Others,74589.336
+Asus,Netbook,11.6,2,1.1,0,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,13053.6
+HP,Notebook,15.6,4,2.04,1,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,27783.921599999998
+Asus,Gaming,15.6,24,2.24,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,158135.04
+HP,Notebook,15.6,8,2.04,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,47365.92
+Asus,Gaming,17.3,16,3.0,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,80133.12
+Lenovo,Gaming,15.6,8,3.2,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,74538.72
+HP,Ultrabook,13.3,8,1.32,0,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,74538.72
+Dell,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,68184.0144
+HP,Notebook,15.6,4,1.63,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,36709.92
+Dell,Notebook,17.3,8,2.8,0,1,127.33567457123111,Intel Core i5,128,1000,0,0,AMD,Linux,47365.92
+Lenovo,Notebook,14.0,8,2.02,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,71395.2
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,42570.72
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i3,0,2000,0,0,Nvidia,No OS / Others,24455.52
+Dell,Notebook,15.6,4,2.3,0,0,141.21199808219862,Intel Core i5,0,500,0,0,AMD,Windows,31168.8
+Dell,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,73366.56
+Dell,Gaming,17.3,16,4.42,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,160520.3856
+Toshiba,Notebook,15.6,8,2.0,0,1,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,45820.799999999996
+Asus,Notebook,15.6,8,2.0,0,1,282.42399616439724,Intel Core i7,256,1000,0,0,Nvidia,Windows,69210.72
+Mediacom,Notebook,13.3,4,1.2,0,1,165.6321180513006,Other Intel Processor,32,0,0,0,Intel,Windows,19660.32
+Asus,Gaming,15.6,8,2.3,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,87858.72
+Dell,Notebook,15.6,8,1.93,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,72940.31999999999
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,42486.004799999995
+HP,Notebook,15.6,4,1.86,0,0,141.21199808219862,Other Intel Processor,256,0,0,0,Intel,Windows,21258.1872
+HP,Gaming,17.3,12,2.62,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,95850.72
+Lenovo,Notebook,14.0,8,1.87,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,45767.52
+Dell,Ultrabook,13.3,8,1.2,1,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,74538.72
+Dell,Notebook,14.0,4,1.6,0,0,157.3505121487356,Intel Core i3,128,0,0,0,Intel,Windows,39207.1536
+HP,Ultrabook,13.3,8,1.34,0,1,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,61005.6
+Acer,Gaming,15.6,8,2.4,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Linux,42517.439999999995
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,18594.719999999998
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Intel,Windows,37589.04
+Lenovo,Notebook,14.0,4,1.87,0,0,157.3505121487356,Intel Core i5,0,500,0,0,Intel,Windows,41824.799999999996
+Lenovo,Notebook,15.6,4,2.15,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,No OS / Others,24634.008
+HP,Notebook,15.6,4,1.86,0,0,141.21199808219862,Intel Core i3,0,500,0,0,Intel,Windows,21152.16
+Lenovo,Notebook,15.6,8,1.99,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,92121.12
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Intel,Windows,26586.719999999998
+Dell,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,59513.227199999994
+Dell,Gaming,17.3,16,4.42,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,143802.72
+HP,Notebook,17.3,8,2.65,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,Intel,Windows,28992.311999999998
+HP,Notebook,17.3,8,2.63,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,Windows,68198.4
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Linux,11934.72
+Mediacom,Notebook,13.3,4,1.35,0,1,165.6321180513006,Other Intel Processor,0,0,32,0,Intel,Windows,13586.4
+Lenovo,Notebook,17.3,6,2.8,0,0,106.11306214269258,Intel Core i7,128,1000,0,0,Nvidia,Windows,50562.72
+HP,Notebook,15.6,6,1.91,0,1,141.21199808219862,AMD Processor,128,0,0,0,AMD,Windows,30310.992
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Windows,32921.712
+Acer,2 in 1 Convertible,11.6,4,1.25,1,1,189.90579052433606,Other Intel Processor,0,0,32,0,Intel,Windows,18594.719999999998
+Lenovo,Notebook,15.6,4,2.05,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Intel,Windows,33566.4
+HP,Ultrabook,13.3,16,1.16,1,1,276.053530085501,Other Intel Processor,512,0,0,0,Intel,Windows,104695.2
+Lenovo,Notebook,17.3,8,3.4,0,1,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,159786.72
+Asus,Notebook,15.6,8,2.5,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,44701.92
+Dell,Ultrabook,13.3,8,1.21,1,1,331.2642361026012,Intel Core i5,128,0,0,0,Intel,Windows,85194.72
+Dell,Notebook,15.6,4,1.93,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,51095.52
+Fujitsu,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,39373.92
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Other Intel Processor,0,500,0,0,Intel,Windows,18328.32
+Lenovo,Notebook,14.0,4,2.02,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,52747.2
+HP,Workstation,17.3,8,3.14,0,0,106.11306214269258,Intel Core i5,0,500,0,0,Nvidia,Windows,99153.5472
+HP,Notebook,14.0,8,1.94,0,0,111.93520355955211,Other Intel Processor,0,2000,0,0,Intel,Windows,20725.92
+HP,Notebook,15.6,6,1.95,0,1,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,34578.72
+Lenovo,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,44222.4
+Lenovo,Notebook,15.6,4,2.05,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,36496.799999999996
+Mediacom,Notebook,14.0,4,1.4,0,0,157.3505121487356,Other Intel Processor,32,0,0,0,Intel,Windows,13266.72
+Toshiba,Ultrabook,14.0,16,1.24,1,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,99367.2
+Lenovo,Gaming,17.3,32,4.6,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,141884.63999999998
+MSI,Gaming,17.3,16,4.14,0,0,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,145401.12
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Linux,39907.252799999995
+Mediacom,Notebook,14.0,4,1.45,0,1,157.3505121487356,Other Intel Processor,32,0,0,0,Intel,Windows,20725.92
+Dell,Notebook,15.6,8,1.9,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,53733.94559999999
+HP,Notebook,13.3,4,1.49,0,0,165.6321180513006,Intel Core i3,128,0,0,0,Intel,Windows,38308.32
+Dell,Notebook,15.6,16,1.93,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,81912.13919999999
+Dell,Netbook,11.6,4,1.26,0,0,135.0942111925629,Other Intel Processor,0,0,16,0,Intel,No OS / Others,15717.599999999999
+MSI,Gaming,17.3,16,4.5,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,125154.72
+HP,Gaming,17.3,16,3.78,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,79813.44
+Lenovo,Ultrabook,14.0,12,1.4,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,89137.44
+Lenovo,Notebook,15.6,12,2.2,1,0,100.45466986113651,Intel Core i7,0,1000,0,0,Intel,Windows,32447.52
+Asus,Gaming,17.3,8,2.73,0,1,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,94305.59999999999
+Asus,2 in 1 Convertible,15.6,8,2.2,1,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,39373.92
+Lenovo,Notebook,15.6,12,2.2,0,0,141.21199808219862,AMD Processor,512,0,0,0,AMD,Windows,50562.72
+Dell,2 in 1 Convertible,11.6,4,1.39,1,0,135.0942111925629,Other Intel Processor,128,0,0,0,Intel,Windows,32127.84
+Samsung,Notebook,15.6,16,2.5,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,90522.72
+Lenovo,Notebook,17.3,4,2.8,0,0,127.33567457123111,Intel Core i3,0,500,0,0,Intel,No OS / Others,28185.12
+Lenovo,Notebook,15.6,8,2.29,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,24455.52
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,107892.0
+Lenovo,Notebook,14.0,8,1.7,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,78534.72
+Dell,2 in 1 Convertible,12.5,8,1.34,1,0,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,88977.59999999999
+Dell,Workstation,15.6,8,2.06,1,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,93932.64
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,64948.32
+HP,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,35616.6144
+Acer,Notebook,14.0,4,1.6,0,0,157.3505121487356,Other Intel Processor,0,0,32,0,Intel,Windows,17529.12
+MSI,Gaming,17.3,16,4.14,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,117162.72
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Linux,24775.2
+MSI,Gaming,15.6,16,1.8,0,0,282.42399616439724,Intel Core i7,256,2000,0,0,Nvidia,Windows,122490.72
+Toshiba,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,74538.72
+Lenovo,Notebook,15.6,6,2.4,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,30049.92
+Lenovo,2 in 1 Convertible,15.6,8,2.0,1,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,69210.72
+Acer,Notebook,14.0,4,1.6,0,0,111.93520355955211,Other Intel Processor,0,0,128,0,Intel,Windows,18594.719999999998
+Lenovo,Notebook,15.6,32,2.5,0,1,282.42399616439724,Other Intel Processor,1000,0,0,0,Nvidia,Windows,261018.72
+Dell,Gaming,15.6,16,2.59,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,46833.652799999996
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Linux,23650.992
+Dell,Notebook,15.6,4,2.25,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Linux,19127.52
+Dell,Notebook,15.6,4,1.93,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Linux,46300.32
+Asus,Gaming,17.3,8,3.0,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,62231.04
+Dell,Notebook,15.6,4,2.18,0,0,141.21199808219862,Intel Core i5,128,0,0,0,AMD,Linux,30316.32
+HP,Ultrabook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,74005.92
+MSI,Gaming,15.6,16,2.94,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,120831.58080000001
+Acer,2 in 1 Convertible,11.6,4,1.25,1,1,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,No OS / Others,20193.12
+HP,Notebook,14.0,8,2.31,0,0,111.93520355955211,Intel Core i5,256,0,0,0,Intel,Windows,59886.72
+Lenovo,Notebook,14.0,8,1.65,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,78055.2
+Dell,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Windows,41345.28
+Fujitsu,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,42570.72
+HP,Notebook,15.6,4,1.88,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,49656.96
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,47898.72
+Mediacom,Notebook,14.0,2,1.4,0,0,157.3505121487356,Other Intel Processor,0,0,32,0,Intel,Windows,12733.92
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,128,0,0,0,Intel,No OS / Others,24935.04
+Asus,2 in 1 Convertible,13.3,6,1.5,1,0,165.6321180513006,Intel Core i5,0,1000,0,0,Intel,Windows,34046.4528
+Dell,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,96969.59999999999
+Asus,Ultrabook,14.0,16,1.1,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,101232.0
+Dell,Gaming,15.6,16,2.62,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,78801.12
+Lenovo,Notebook,15.6,4,1.8,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,44169.119999999995
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Windows,30849.12
+Asus,Notebook,15.6,8,2.0,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,21258.719999999998
+Asus,Notebook,15.6,8,1.99,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,48304.7136
+Dell,Ultrabook,13.3,8,1.23,1,0,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,99580.31999999999
+Lenovo,Notebook,14.0,2,1.42,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,13266.72
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,93635.3376
+Dell,Notebook,15.6,16,2.06,1,0,282.42399616439724,Intel Core i7,1000,0,0,0,Nvidia,Windows,127818.72
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,59087.52
+HP,Notebook,17.0,8,2.6,0,0,107.98564559226952,AMD Processor,0,1000,0,0,AMD,Windows,27753.552
+Lenovo,Ultrabook,14.0,16,1.14,0,1,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,130536.0
+Asus,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,No OS / Others,62284.32
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,23976.0
+Lenovo,Notebook,14.0,4,1.43,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,14598.72
+Acer,Ultrabook,14.0,8,1.8,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,48964.32
+Razer,Gaming,14.0,16,1.95,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,138474.72
+Toshiba,Notebook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,64628.64
+Lenovo,Ultrabook,12.5,8,1.36,0,1,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,84395.52
+Asus,Gaming,17.3,32,3.8,0,1,127.33567457123111,Intel Core i7,512,0,0,0,Nvidia,Windows,149130.72
+Acer,Gaming,15.6,8,2.4,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Linux,37775.52
+Dell,Ultrabook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,77250.672
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,63499.10399999999
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,No OS / Others,19441.872
+Toshiba,Notebook,15.6,8,2.0,0,1,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,56689.92
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,48964.32
+Dell,Notebook,15.6,16,2.2,0,0,141.21199808219862,Intel Core i7,256,2000,0,0,AMD,Windows,60472.799999999996
+Lenovo,Gaming,15.6,8,3.31,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,63722.88
+Dell,Gaming,17.3,32,4.42,0,1,254.67134914246222,Intel Core i7,512,1000,0,0,Nvidia,Windows,167691.8736
+Dell,Notebook,14.0,8,1.56,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,65481.119999999995
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,22324.32
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,28504.8
+HP,Notebook,15.6,6,2.04,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,AMD,Windows,28717.92
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,79215.1056
+Toshiba,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,26533.44
+Dell,Notebook,15.6,8,2.06,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,50882.4
+HP,Notebook,15.6,8,2.1,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,AMD,Windows,39693.6
+Toshiba,Notebook,15.6,8,2.0,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,67026.23999999999
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Linux,21951.36
+Microsoft,Ultrabook,13.5,8,1.252,1,0,200.84255993695703,Intel Core i7,256,0,0,0,Intel,Windows,99519.048
+Lenovo,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,AMD,Windows,43580.376000000004
+Lenovo,2 in 1 Convertible,13.3,8,1.3,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,55091.52
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,AMD Processor,128,0,0,0,AMD,Windows,18594.719999999998
+HP,2 in 1 Convertible,14.0,4,1.63,1,1,157.3505121487356,Intel Core i3,128,0,0,0,Nvidia,Windows,37242.72
+MSI,Gaming,15.6,16,2.4,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,68944.31999999999
+Asus,Ultrabook,14.0,8,1.1,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,60472.799999999996
+HP,2 in 1 Convertible,11.6,8,1.4,1,0,135.0942111925629,Other Intel Processor,0,0,64,0,Intel,No OS / Others,26373.6
+LG,Ultrabook,15.6,8,1.09,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,122490.72
+Acer,Gaming,15.6,16,2.5,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,69210.72
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,53168.111999999994
+Asus,Notebook,15.6,4,1.86,0,0,100.45466986113651,Other Intel Processor,128,0,0,0,Intel,Windows,22324.32
+Dell,Gaming,15.6,16,3.21,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,109277.28
+HP,Notebook,17.3,4,2.5,0,1,127.33567457123111,Intel Core i3,256,0,0,0,AMD,Windows,37242.72
+Lenovo,2 in 1 Convertible,13.3,8,1.19,1,1,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,79866.72
+Dell,Gaming,15.6,16,3.49,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,149916.6
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i5,0,500,0,0,AMD,Windows,32639.8608
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Windows,29073.297599999994
+HP,Notebook,17.3,6,2.65,0,1,127.33567457123111,AMD Processor,0,2000,0,0,AMD,Windows,30316.32
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,16943.04
+Acer,Notebook,14.0,4,1.45,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,No OS / Others,19980.0
+Lenovo,Notebook,14.0,4,1.7,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,37242.72
+HP,Workstation,17.3,8,3.14,0,0,127.33567457123111,Intel Core i7,0,500,0,0,Nvidia,Windows,101657.7072
+Lenovo,2 in 1 Convertible,14.0,8,1.42,1,0,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,137995.19999999998
+Toshiba,Notebook,13.3,8,1.5,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,51841.439999999995
+Acer,Netbook,11.6,4,1.4,0,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,14332.32
+Lenovo,2 in 1 Convertible,14.0,16,1.38,1,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,93186.72
+Asus,2 in 1 Convertible,12.5,4,1.2,1,0,176.23257360658386,Other Intel Processor,0,0,64,0,Intel,No OS / Others,35644.32
+Toshiba,Ultrabook,13.3,16,1.36,1,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,100006.56
+HP,Notebook,15.6,4,2.1,0,1,141.21199808219862,Intel Core i7,0,500,0,0,AMD,Windows,36709.92
+Dell,Gaming,15.6,8,2.56,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,43636.32
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,21258.719999999998
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,22857.12
+Lenovo,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i5,0,2000,0,0,Intel,Windows,33110.856
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,No OS / Others,23976.0
+Dell,Notebook,15.6,8,2.18,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,42357.6
+Acer,2 in 1 Convertible,13.3,8,1.6,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,53226.72
+Lenovo,Workstation,15.6,16,2.18,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,98834.4
+Lenovo,Notebook,14.0,8,1.8,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,63456.479999999996
+HP,Notebook,17.3,6,2.71,0,1,127.33567457123111,AMD Processor,0,2000,0,0,AMD,Windows,34898.932799999995
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,66546.72
+Dell,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Linux,58021.92
+Dell,Notebook,15.6,8,1.98,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Linux,38681.28
+Asus,Notebook,14.0,4,1.5,0,0,157.3505121487356,Other Intel Processor,0,0,32,0,Intel,Windows,15877.439999999999
+Dell,Notebook,15.6,16,1.93,0,0,141.21199808219862,Intel Core i5,512,0,0,0,Intel,Windows,76012.44480000001
+Lenovo,Notebook,14.0,8,1.87,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Windows,45664.6896
+Dell,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,62817.119999999995
+Lenovo,Notebook,15.6,4,2.19,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,15877.439999999999
+Mediacom,Notebook,14.0,4,1.4,0,1,161.72539083525606,Other Intel Processor,0,32,0,0,Intel,Windows,14119.199999999999
+HP,Notebook,17.3,8,2.63,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,63936.0
+Lenovo,Ultrabook,14.0,8,1.17,0,1,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,89864.1792
+HP,2 in 1 Convertible,13.3,8,1.58,1,1,117.82653006268643,Intel Core i5,256,0,0,0,Intel,Windows,44574.048
+Lenovo,Ultrabook,14.0,8,1.32,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,79866.72
+Dell,Gaming,17.3,32,4.36,0,0,254.67134914246222,Intel Core i7,1000,1000,0,0,Nvidia,Windows,194972.83200000002
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,71847.0144
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,No OS / Others,26101.872
+Dell,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,AMD,Windows,38308.32
+Dell,2 in 1 Convertible,13.3,4,1.71,1,0,165.6321180513006,Intel Core i3,0,1000,0,0,Intel,Windows,34578.72
+Dell,Notebook,15.6,8,2.32,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,AMD,Linux,31409.625599999996
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,AMD Processor,0,1000,0,0,AMD,Windows,26053.92
+Acer,Gaming,17.3,16,4.2,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,103096.8
+Dell,Notebook,15.6,12,2.25,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,34578.72
+HP,Notebook,15.6,6,2.1,0,0,141.21199808219862,AMD Processor,128,1000,0,0,AMD,Windows,34632.0
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,29783.52
+Lenovo,Notebook,13.3,8,1.44,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,51148.799999999996
+Lenovo,Notebook,15.6,4,1.85,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Intel,Windows,41505.119999999995
+HP,Workstation,15.6,16,2.6,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,128884.31999999999
+Dell,2 in 1 Convertible,13.3,8,1.55,1,0,165.6321180513006,Intel Core i5,0,1000,0,0,Intel,Windows,35111.52
+MSI,Gaming,15.6,16,1.8,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,111593.89439999999
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,21887.424
+Dell,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,64308.96
+Dell,Notebook,15.6,8,2.0,0,0,100.45466986113651,Intel Core i3,256,0,0,0,Intel,Windows,35431.2
+Toshiba,Notebook,14.0,8,1.25,1,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,81784.8
+Lenovo,2 in 1 Convertible,14.0,8,1.7,1,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,53226.72
+Lenovo,Workstation,15.6,16,2.5,0,1,282.42399616439724,Intel Core i7,1000,0,0,0,Nvidia,Windows,175770.72
+Acer,Notebook,14.0,2,1.68,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,No OS / Others,17582.399999999998
+Samsung,Ultrabook,13.3,16,0.81,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,87858.72
+HP,Notebook,15.6,8,1.86,0,0,141.21199808219862,Intel Core i3,256,0,0,0,Intel,Windows,28717.92
+Dell,Notebook,14.0,8,1.6,0,0,111.93520355955211,Intel Core i5,256,0,0,0,Intel,Windows,60031.1088
+HP,Workstation,17.3,16,3.0,0,1,127.33567457123111,Other Intel Processor,256,0,0,0,Nvidia,Windows,233845.91999999998
+Lenovo,Netbook,11.6,4,1.4,1,0,135.0942111925629,Other Intel Processor,128,0,0,0,Intel,Windows,25308.0
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,101232.0
+Asus,Notebook,15.6,4,2.45,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Nvidia,No OS / Others,30849.12
+Lenovo,Ultrabook,14.0,4,1.7,0,0,157.3505121487356,Intel Core i5,180,0,0,0,Intel,Windows,58394.88
+Asus,Notebook,15.6,4,2.37,0,0,100.45466986113651,Intel Core i7,256,0,0,0,Intel,Windows,45282.672
+Lenovo,2 in 1 Convertible,13.3,8,1.3,1,1,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,63882.72
+HP,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,58554.72
+HP,Workstation,15.6,8,2.59,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,83170.08
+Dell,Gaming,15.6,16,4.42,0,1,282.42399616439724,Intel Core i7,256,1000,0,0,Nvidia,Windows,152859.7872
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,31914.719999999998
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,55837.439999999995
+Dell,Ultrabook,12.5,16,1.18,0,0,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,99047.51999999999
+Google,Ultrabook,12.3,8,1.1,1,0,234.50740003017813,Intel Core i5,256,0,0,0,Intel,No OS / Others,83063.52
+Asus,Ultrabook,13.3,8,1.2,0,1,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,60153.119999999995
+Dell,Notebook,13.3,4,1.65,0,0,117.82653006268643,Intel Core i3,0,500,0,0,Intel,Windows,45234.72
+Acer,Notebook,13.3,4,1.6,0,0,117.82653006268643,Intel Core i5,128,0,0,0,Intel,Windows,34898.4
+Asus,Notebook,17.3,4,2.8,0,0,90.58340172449303,Other Intel Processor,0,1000,0,0,Nvidia,Windows,25059.715199999995
+Dell,Gaming,15.6,16,2.72,1,1,282.42399616439724,Intel Core i7,128,1000,0,0,Nvidia,Windows,58554.72
+Samsung,Ultrabook,13.3,8,1.31,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,85194.72
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Linux,15877.439999999999
+Dell,Notebook,15.6,16,2.3,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,62938.065599999994
+Samsung,2 in 1 Convertible,15.0,16,1.71,1,0,146.86047800548656,Intel Core i7,256,0,0,0,AMD,Windows,95850.72
+Toshiba,Notebook,14.0,4,1.75,0,1,111.93520355955211,Intel Core i5,128,0,0,0,Intel,Windows,54345.6
+Dell,Gaming,15.6,8,2.62,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,58554.72
+HP,Ultrabook,12.5,4,1.26,0,0,125.36742798669837,Intel Core i5,256,0,0,0,Intel,Windows,66280.31999999999
+Asus,2 in 1 Convertible,15.6,12,2.3,1,0,141.21199808219862,Intel Core i7,0,2000,0,0,Nvidia,Windows,44701.92
+Lenovo,Notebook,15.6,16,2.5,0,0,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,126273.59999999999
+Acer,Notebook,14.0,4,1.8,0,1,157.3505121487356,Intel Core i3,128,0,0,0,Intel,Windows,33886.08
+Razer,Gaming,14.0,16,1.95,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Nvidia,Windows,154458.72
+Asus,Notebook,15.6,8,2.0,0,0,141.21199808219862,Other Intel Processor,128,0,0,0,Intel,Windows,31003.631999999998
+Dell,Gaming,17.3,32,4.42,0,1,127.33567457123111,Intel Core i7,1000,1000,0,0,Nvidia,Windows,191211.264
+Asus,Gaming,17.3,16,4.3,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,125208.0
+Toshiba,Ultrabook,14.0,16,1.47,0,1,157.3505121487356,Intel Core i7,512,0,0,0,Nvidia,Windows,93985.92
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,No OS / Others,17529.12
+Lenovo,Ultrabook,14.0,16,1.7,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,122490.72
+MSI,Gaming,14.0,16,1.6,0,1,157.3505121487356,Intel Core i7,256,1000,0,0,Nvidia,Windows,100752.48
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,58021.92
+Lenovo,Gaming,15.6,4,2.4,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,53226.72
+Acer,Gaming,17.3,16,4.2,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,122490.72
+Dell,Gaming,15.6,8,2.62,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,52480.799999999996
+Asus,Gaming,15.6,8,2.24,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,71341.92
+Vero,Notebook,14.0,4,1.22,0,0,157.3505121487356,Other Intel Processor,0,0,32,0,Intel,Windows,10810.512
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,104961.59999999999
+Lenovo,2 in 1 Convertible,15.6,8,2.08,1,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,51095.52
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Other Intel Processor,0,0,512,0,Intel,MacOS,62071.2
+Lenovo,2 in 1 Convertible,14.0,8,1.42,1,1,209.8006828649808,Intel Core i5,256,0,0,0,Intel,Windows,124142.4
+Asus,Notebook,14.0,4,1.63,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,15930.72
+Dell,Notebook,15.6,8,1.95,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,43156.799999999996
+Lenovo,2 in 1 Convertible,13.9,8,1.38,1,1,158.48253022174808,Intel Core i7,256,0,0,0,Intel,Windows,71874.72
+Dell,Notebook,15.6,8,2.0,0,0,141.21199808219862,Intel Core i3,256,0,0,0,AMD,Windows,39373.92
+HP,Workstation,15.6,8,3.14,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,110017.872
+Asus,Notebook,15.6,8,2.37,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,58554.72
+Dell,Ultrabook,13.3,8,1.29,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,79866.72
+Dell,Notebook,15.6,8,2.06,1,0,282.42399616439724,Intel Core i5,256,0,0,0,Nvidia,Windows,93186.72
+Dell,Netbook,11.6,4,1.63,0,0,135.0942111925629,Other Intel Processor,128,0,0,0,Intel,Windows,39640.32
+HP,Netbook,12.5,8,1.26,0,0,125.36742798669837,Intel Core i5,256,0,0,0,Intel,Windows,74005.92
+Toshiba,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,41558.4
+HP,Notebook,15.6,8,2.04,0,0,100.45466986113651,AMD Processor,0,2000,0,0,AMD,Windows,33513.119999999995
+Dell,Gaming,15.6,16,2.62,0,0,282.42399616439724,Intel Core i7,512,0,0,0,Nvidia,Windows,89457.12
+Lenovo,Notebook,15.6,4,2.4,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,32447.52
+HP,Gaming,17.3,12,3.74,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,AMD,Windows,93186.72
+MSI,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,128671.2
+Samsung,Ultrabook,13.3,8,0.81,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,79866.72
+Dell,Notebook,15.6,8,1.98,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,51202.079999999994
+Dell,Notebook,15.6,8,2.18,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,42081.076799999995
+Lenovo,Ultrabook,14.0,8,1.32,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,99047.51999999999
+Razer,Ultrabook,12.5,16,1.29,1,1,352.4651472131677,Intel Core i7,512,0,0,0,Intel,Windows,95850.72
+HP,Netbook,11.6,4,1.23,0,0,135.0942111925629,Other Intel Processor,0,0,16,0,Intel,No OS / Others,20512.8
+Dell,Gaming,17.3,16,4.36,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,133467.4656
+Dell,Notebook,14.0,4,1.76,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,40226.4
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,26101.872
+Toshiba,Ultrabook,14.0,4,1.25,0,0,111.93520355955211,Intel Core i5,128,0,0,0,Intel,Windows,58075.2
+Lenovo,Ultrabook,14.0,8,1.13,0,1,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,133146.72
+MSI,Gaming,15.6,8,2.4,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,63882.72
+Lenovo,Ultrabook,14.0,8,1.13,0,1,157.3505121487356,Intel Core i5,0,0,256,0,Intel,Windows,99900.0
+Toshiba,Notebook,14.0,4,1.75,0,0,111.93520355955211,Other Intel Processor,128,0,0,0,Intel,Windows,26586.719999999998
+Asus,2 in 1 Convertible,13.3,8,1.1,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,72354.23999999999
+Dell,Notebook,14.0,4,1.76,0,0,111.93520355955211,Intel Core i3,0,500,0,0,Intel,Windows,31168.8
+Acer,Netbook,11.6,4,1.35,0,1,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,No OS / Others,18914.399999999998
+Acer,Notebook,14.0,8,1.5,0,1,157.3505121487356,Intel Core i3,128,0,0,0,Intel,Windows,32980.32
+Razer,Gaming,17.3,32,3.49,1,0,254.67134914246222,Intel Core i7,512,0,0,0,Nvidia,Windows,292986.72
+Lenovo,Ultrabook,14.0,16,1.1,0,1,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,111834.72
+Asus,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Linux,27652.32
+Lenovo,Notebook,14.0,8,1.7,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,63190.079999999994
+Lenovo,Notebook,14.0,8,1.32,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,87912.0
+Dell,Gaming,15.6,16,3.21,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,147832.28639999998
+Asus,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,128884.31999999999
+Toshiba,Notebook,15.6,4,2.0,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,35644.32
+Lenovo,Notebook,14.0,4,1.5,0,0,111.93520355955211,Other Intel Processor,0,0,16,0,Intel,No OS / Others,17316.0
+Asus,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i5,0,128,0,0,Intel,Windows,31435.199999999997
+Asus,Gaming,17.3,16,2.73,0,0,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,95850.72
+Dell,Gaming,17.3,32,4.42,0,1,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,163723.57919999998
+HP,Notebook,17.3,8,2.63,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,Nvidia,Windows,48484.799999999996
+Dell,Notebook,15.6,8,2.18,0,0,100.45466986113651,Intel Core i5,128,0,0,0,Intel,Windows,38041.3872
+HP,Ultrabook,14.0,8,1.54,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,99633.59999999999
+Dell,Notebook,15.6,4,2.18,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,39373.92
+HP,2 in 1 Convertible,11.6,4,1.4,1,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,No OS / Others,32767.199999999997
+Asus,Ultrabook,13.3,8,1.45,0,1,165.6321180513006,Intel Core i5,512,0,0,0,Nvidia,Windows,54665.28
+HP,2 in 1 Convertible,13.3,8,1.28,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,121318.56
+HP,Ultrabook,14.0,8,1.54,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,78215.04
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Other Intel Processor,128,0,0,0,Intel,No OS / Others,15930.72
+Asus,Gaming,15.6,16,2.1,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,101178.72
+Dell,Notebook,17.3,8,2.83,0,0,127.33567457123111,Intel Core i7,0,1000,0,0,AMD,Linux,46087.2
+Lenovo,Ultrabook,14.0,8,1.96,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,101391.84
+Asus,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,41931.36
+Dell,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,128,0,0,0,Intel,Windows,50349.6
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,23922.719999999998
+HP,2 in 1 Convertible,13.3,8,1.28,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,136343.52
+Dell,Notebook,13.3,8,1.62,1,0,165.6321180513006,Intel Core i5,0,1000,0,0,Intel,Windows,34578.72
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,No OS / Others,24988.32
+Lenovo,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,45323.1648
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,71874.72
+Toshiba,Notebook,13.3,4,1.05,0,0,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,68464.8
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,No OS / Others,54185.759999999995
+Dell,Ultrabook,13.3,16,1.29,1,0,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,119347.2
+HP,Notebook,15.6,4,2.07,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,48484.799999999996
+Toshiba,Ultrabook,13.3,8,1.2,0,0,117.82653006268643,Intel Core i5,256,0,0,0,Intel,Windows,58341.6
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,103896.0
+Acer,Notebook,14.0,8,1.56,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,48058.56
+Dell,Workstation,15.6,8,2.23,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,94731.84
+Lenovo,Notebook,15.6,4,2.38,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,56210.4
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,AMD,No OS / Others,25521.12
+Toshiba,Notebook,15.6,8,2.0,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,73952.64
+Lenovo,Notebook,13.3,4,1.44,0,1,165.6321180513006,Intel Core i3,180,0,0,0,Intel,Windows,39160.799999999996
+Samsung,Ultrabook,15.0,16,1.23,0,0,146.86047800548656,Intel Core i7,256,0,0,0,Nvidia,Windows,98514.72
+Dell,Ultrabook,12.5,8,1.6,0,0,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,90043.2
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Linux,21258.1872
+Xiaomi,Ultrabook,13.3,8,1.28,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Nvidia,Windows,49816.799999999996
+Dell,Notebook,15.6,4,2.18,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,48618.0
+HP,Notebook,15.6,4,2.04,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,44701.92
+HP,2 in 1 Convertible,13.3,4,1.28,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,90576.0
+HP,2 in 1 Convertible,15.6,4,2.3,1,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,36486.14399999999
+Asus,Notebook,14.1,4,1.65,0,0,111.1413368676404,Other Intel Processor,0,0,32,0,Intel,Windows,18541.44
+Lenovo,Notebook,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,35644.32
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,19660.32
+HP,2 in 1 Convertible,13.3,4,1.28,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,95850.72
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Linux,24279.695999999996
+Asus,Gaming,17.3,12,2.2,0,0,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,72988.272
+Acer,Netbook,11.6,4,1.25,0,1,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,No OS / Others,15824.16
+Lenovo,Notebook,17.3,4,2.8,0,0,106.11306214269258,AMD Processor,0,500,0,0,AMD,Windows,20193.12
+HP,Notebook,14.0,4,1.95,0,0,157.3505121487356,Intel Core i5,128,0,0,0,Intel,Windows,67399.2
+HP,2 in 1 Convertible,13.3,16,1.42,1,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,74538.72
+Samsung,Ultrabook,15.0,8,1.17,0,0,146.86047800548656,Intel Core i7,256,0,0,0,Intel,Windows,90522.72
+Lenovo,Ultrabook,14.0,8,1.32,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,95850.72
+MSI,Gaming,17.3,16,2.43,0,1,254.67134914246222,Intel Core i7,512,2000,0,0,Nvidia,Windows,141138.72
+Toshiba,Notebook,13.3,8,1.05,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,78588.0
+Dell,Gaming,15.6,8,2.62,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Linux,49497.119999999995
+HP,Notebook,15.6,8,2.04,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,47952.0
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Windows,32713.92
+Dell,Notebook,15.6,8,1.9,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,49816.799999999996
+Dell,2 in 1 Convertible,13.3,8,1.24,1,0,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,107257.968
+Asus,Gaming,17.3,32,3.58,0,1,127.33567457123111,Intel Core i7,512,0,0,0,Nvidia,Windows,68145.12
+Dell,2 in 1 Convertible,13.3,16,1.22,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,87858.72
+Lenovo,Ultrabook,14.0,8,1.13,0,1,157.3505121487356,Intel Core i7,0,0,256,0,Intel,Windows,109170.72
+Lenovo,Notebook,15.6,8,1.95,0,1,141.21199808219862,Intel Core i5,512,0,0,0,Intel,Windows,104588.1072
+LG,Ultrabook,15.6,16,1.08,1,1,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,111834.72
+HP,Netbook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i7,512,0,0,0,Intel,Windows,79014.23999999999
+Acer,Notebook,15.6,4,2.2,0,1,141.21199808219862,Other Intel Processor,0,0,16,0,Intel,No OS / Others,19127.52
+Lenovo,Notebook,15.6,8,2.6,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,42037.92
+LG,Ultrabook,14.0,8,0.98,1,1,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,101178.72
+Dell,Notebook,14.0,8,1.6,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,64202.399999999994
+HP,Ultrabook,12.5,8,1.09,1,0,352.4651472131677,Other Intel Processor,240,0,0,0,Intel,Windows,165168.0
+Lenovo,Notebook,15.6,6,2.2,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,42037.92
+HP,Notebook,15.6,8,2.04,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,54291.78719999999
+Acer,Notebook,15.6,4,2.4,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,26586.719999999998
+Lenovo,Notebook,13.3,4,1.44,0,0,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,46939.68
+HP,Notebook,13.3,8,1.49,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,51148.799999999996
+MSI,Gaming,17.3,16,2.7,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,85194.72
+Dell,Gaming,15.6,16,2.6,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,71874.72
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,59668.804800000005
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,AMD,Windows,36496.2672
+HP,Ultrabook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,69103.62719999999
+HP,Ultrabook,13.3,8,1.39,1,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,61218.72
+Toshiba,Notebook,15.6,16,2.4,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,105228.0
+Lenovo,2 in 1 Convertible,13.3,8,1.37,1,1,165.6321180513006,Intel Core i5,512,0,0,0,Intel,Windows,97236.0
+Dell,Notebook,15.6,4,1.95,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,38889.072
+Lenovo,Ultrabook,12.5,8,1.36,0,1,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,87912.0
+HP,Notebook,15.6,8,2.31,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,62071.2
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Windows,37725.436799999996
+HP,Notebook,14.0,4,1.95,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,61218.72
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,16463.52
+HP,Ultrabook,12.5,4,1.26,0,0,176.23257360658386,Intel Core i5,0,500,0,0,Intel,Windows,84129.12
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,No OS / Others,15392.591999999999
+Lenovo,2 in 1 Convertible,13.3,16,1.3,1,1,276.053530085501,Intel Core i7,1000,0,0,0,Intel,Windows,95850.72
+Toshiba,Notebook,14.0,4,1.47,0,1,157.3505121487356,Intel Core i5,128,0,0,0,Intel,Windows,58874.4
+HP,Netbook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,88924.31999999999
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,29762.208
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,63882.72
+Dell,Ultrabook,14.0,8,1.36,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,87325.92
+Dell,Gaming,17.3,16,4.36,0,0,169.78089942830815,Intel Core i7,512,1000,0,0,Nvidia,Windows,146946.24
+HP,Gaming,17.3,8,2.75,0,1,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,74538.72
+Asus,Notebook,17.3,4,2.8,0,0,106.11306214269258,Other Intel Processor,0,1000,0,0,Nvidia,Windows,28238.399999999998
+Acer,Notebook,15.6,4,2.23,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,32980.32
+Toshiba,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,59620.32
+Lenovo,2 in 1 Convertible,11.3,8,1.1,1,1,194.94753717542463,Other Intel Processor,256,0,0,0,Intel,Windows,69210.72
+Lenovo,Gaming,15.6,16,2.5,0,1,141.21199808219862,AMD Processor,512,1000,0,0,AMD,Windows,53226.72
+Dell,Ultrabook,12.5,8,1.36,1,0,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,78438.816
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,No OS / Others,36496.799999999996
+Dell,Notebook,17.3,4,2.36,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,AMD,Windows,35111.52
+Acer,Notebook,14.0,4,1.68,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,No OS / Others,18594.719999999998
+HP,Workstation,15.6,8,2.0,0,1,141.21199808219862,Intel Core i7,8,0,0,0,Nvidia,Windows,119826.72
+Dell,Ultrabook,14.0,8,1.36,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,94572.0
+Toshiba,Notebook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,77788.8
+Asus,2 in 1 Convertible,12.5,8,1.2,0,0,176.23257360658386,Other Intel Processor,0,0,64,0,Intel,No OS / Others,61751.52
+Lenovo,Ultrabook,14.0,8,1.7,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,79333.3872
+Dell,Gaming,17.3,16,4.36,0,1,254.67134914246222,Intel Core i7,512,1000,0,0,Nvidia,Windows,168045.12
+Dell,2 in 1 Convertible,13.3,8,1.24,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,101178.72
+HP,2 in 1 Convertible,11.6,4,1.45,1,0,135.0942111925629,Other Intel Processor,256,0,0,0,Intel,Windows,41292.0
+Dell,Ultrabook,13.3,8,1.3,0,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,67559.04
+Acer,2 in 1 Convertible,11.6,4,1.25,1,1,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,No OS / Others,20725.92
+Toshiba,Notebook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,81784.8
+Lenovo,Ultrabook,12.5,8,1.36,0,1,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,93772.8
+Acer,Notebook,15.6,12,2.4,0,0,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,53759.52
+Toshiba,Ultrabook,12.5,8,1.1,1,0,176.23257360658386,Intel Core i7,512,0,0,0,Intel,Windows,95371.2
+HP,Notebook,15.6,8,2.04,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Nvidia,Windows,45101.52
+Dell,Notebook,15.6,4,2.25,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,Linux,24808.233599999996
+Dell,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,43956.0
+HP,Notebook,15.6,4,2.04,0,0,141.21199808219862,Intel Core i3,0,500,0,0,Intel,Windows,36496.799999999996
+Dell,Gaming,17.3,32,4.42,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,167778.72
+Lenovo,Notebook,15.6,6,2.4,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,37029.6
+Dell,2 in 1 Convertible,13.3,16,1.22,1,0,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,101178.72
+Dell,Ultrabook,14.0,8,1.5,1,0,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,104587.57439999998
+Dell,Gaming,17.3,32,4.42,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,149184.0
+Toshiba,Notebook,14.0,8,1.95,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,62870.399999999994
+Asus,Gaming,17.3,16,2.73,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,109218.672
+HP,Notebook,15.6,8,2.04,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,Windows,52161.119999999995
+Lenovo,Notebook,14.0,4,1.7,0,0,111.93520355955211,Intel Core i5,0,0,0,508,Intel,Windows,53386.56
+Asus,2 in 1 Convertible,15.6,16,2.3,1,0,282.42399616439724,Intel Core i7,512,2000,0,0,Nvidia,Windows,95850.72
+HP,Notebook,15.6,6,2.04,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,Intel,Windows,30849.12
+Asus,Gaming,17.3,16,2.99,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,93186.72
+Dell,2 in 1 Convertible,15.6,12,2.19,1,1,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,69210.72
+Toshiba,Notebook,13.3,4,1.2,0,0,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,63669.6
+Lenovo,Notebook,15.6,6,2.2,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,29250.719999999998
+Fujitsu,Notebook,15.6,4,2.3,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,34578.72
+Toshiba,Notebook,14.0,4,1.75,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,48751.2
+Dell,Notebook,15.6,4,2.25,0,0,100.45466986113651,Intel Core i5,0,500,0,0,AMD,Windows,31914.719999999998
+HP,Notebook,15.6,8,2.04,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,42943.68
+Lenovo,Gaming,15.6,8,2.5,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,63349.92
+Dell,Notebook,15.6,8,2.36,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,AMD,Windows,39906.72
+Dell,Notebook,14.0,8,1.6,0,0,157.3505121487356,Intel Core i5,128,0,0,0,Intel,Windows,59620.32
+HP,Netbook,12.5,8,0.97,0,0,176.23257360658386,Other Intel Processor,512,0,0,0,Intel,Windows,101658.23999999999
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i3,128,1000,0,0,AMD,Windows,26586.719999999998
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Other Intel Processor,128,0,0,0,Intel,No OS / Others,14418.633600000001
+Lenovo,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,71874.72
+Dell,2 in 1 Convertible,13.3,8,1.68,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,47365.92
+Asus,Notebook,13.3,8,1.4,0,0,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,61272.0
+HP,Ultrabook,13.3,8,1.11,1,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,71874.72
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,20246.399999999998
+Asus,Gaming,15.6,16,2.5,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,95850.72
+HP,Ultrabook,14.0,8,1.48,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,111301.92
+Acer,Gaming,15.6,8,2.7,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,67132.8
+HP,Notebook,13.3,8,1.34,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,63349.92
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,29144.16
+HP,Notebook,14.0,4,1.64,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,41505.119999999995
+Toshiba,Notebook,13.3,4,1.2,0,0,165.6321180513006,Intel Core i5,128,0,0,0,Intel,Windows,63669.6
+HP,Notebook,14.0,4,1.48,0,0,111.93520355955211,Intel Core i5,256,0,0,0,Intel,Windows,58607.46719999999
+HP,Notebook,14.0,4,1.95,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,64202.399999999994
+HP,Ultrabook,14.0,8,1.43,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,77202.72
+HP,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Nvidia,Windows,55904.5728
+HP,Notebook,14.0,4,1.64,0,0,111.93520355955211,Intel Core i3,0,500,0,0,Intel,Windows,36443.52
+Dell,Gaming,15.6,8,2.65,0,0,141.21199808219862,Intel Core i5,0,0,0,1000,Nvidia,Windows,50562.72
+HP,Ultrabook,12.5,4,1.26,0,0,176.23257360658386,Intel Core i5,0,500,0,0,Intel,Windows,81997.92
+HP,Notebook,14.0,4,1.48,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,84715.2
+HP,Ultrabook,14.0,8,1.54,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,100550.5488
+HP,Notebook,13.3,4,1.49,0,0,117.82653006268643,Intel Core i3,0,500,0,0,Intel,Windows,42624.0
+Toshiba,Notebook,13.3,8,1.5,0,0,117.82653006268643,Intel Core i5,256,0,0,0,Intel,Windows,64468.799999999996
+HP,Notebook,15.6,4,2.04,0,0,100.45466986113651,Intel Core i3,256,0,0,0,Intel,Windows,41025.0672
+Lenovo,Notebook,17.3,16,2.4,0,1,254.67134914246222,Intel Core i7,512,0,0,0,Nvidia,Windows,158135.04
+Toshiba,Notebook,14.0,8,1.47,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,79387.2
+HP,Notebook,14.0,8,1.43,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,118761.12
+Dell,2 in 1 Convertible,15.6,4,2.08,1,1,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,42410.3472
+Toshiba,Ultrabook,13.3,8,1.2,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,84715.2
+HP,Notebook,13.3,8,1.11,0,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,61218.72
+HP,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Nvidia,Windows,63159.7104
+Dell,Notebook,15.6,8,2.09,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,55754.3232
+HP,Ultrabook,12.5,4,1.26,0,0,125.36742798669837,Intel Core i5,256,0,0,0,Intel,Windows,83063.52
+HP,Notebook,14.0,4,2.31,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,63349.92
+HP,Notebook,14.0,4,1.95,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,56476.799999999996
+Dell,Ultrabook,13.3,8,1.29,1,0,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,86526.72
+HP,Notebook,17.3,8,2.63,0,0,127.33567457123111,Intel Core i5,256,0,0,0,Nvidia,Windows,57542.4
+HP,Notebook,14.0,4,1.64,0,0,111.93520355955211,Intel Core i5,256,0,0,0,Intel,Windows,51841.439999999995
+Acer,Notebook,15.6,6,2.1,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,21791.52
+MSI,Gaming,17.3,8,2.7,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,63499.10399999999
+HP,Notebook,14.0,8,1.95,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,63669.6
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,65480.587199999994
+HP,Ultrabook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,71874.72
+HP,Notebook,15.6,4,2.04,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,39533.76
+Toshiba,Ultrabook,14.0,8,1.47,0,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,91908.0
+Dell,Notebook,15.6,8,2.09,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,56633.976
+HP,Notebook,14.0,8,1.64,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,53839.9728
+Lenovo,2 in 1 Convertible,15.6,4,1.8,1,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,45128.159999999996
+Vero,Notebook,14.0,2,1.45,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,11231.424
+Toshiba,Notebook,15.6,16,2.4,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,75924.0
+Lenovo,Notebook,15.6,8,2.3,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,55922.687999999995
+HP,Notebook,14.0,4,1.54,0,0,157.3505121487356,Intel Core i5,0,500,0,0,Intel,Windows,53280.0
+HP,Notebook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i5,256,500,0,0,Intel,Windows,112065.9552
+HP,Notebook,14.0,8,1.43,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,78268.31999999999
+MSI,Gaming,17.3,16,3.78,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,82351.6992
+Lenovo,Gaming,17.3,16,4.6,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,122010.66719999998
+Asus,Netbook,11.6,4,1.2,0,0,135.0942111925629,Other Intel Processor,0,0,16,0,Intel,No OS / Others,15339.311999999998
+Lenovo,Notebook,14.0,16,1.1,0,1,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,139593.6
+HP,Notebook,15.6,8,1.91,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,52161.119999999995
+Dell,2 in 1 Convertible,15.6,8,2.3,1,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,58288.32
+HP,Notebook,15.6,4,2.04,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,52161.119999999995
+Dell,Ultrabook,13.3,16,1.2,1,0,276.053530085501,Intel Core i7,1000,0,0,0,Intel,Windows,120093.12
+HP,Notebook,15.6,4,2.31,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,37570.392
+HP,Notebook,15.6,4,1.96,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,No OS / Others,26586.719999999998
+Acer,Notebook,15.6,8,2.4,0,0,100.45466986113651,AMD Processor,0,1000,0,0,AMD,Windows,23922.719999999998
+Dell,2 in 1 Convertible,13.3,12,1.6,1,1,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,69210.72
+MSI,Gaming,15.6,16,2.94,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,96916.31999999999
+HP,Notebook,15.6,8,2.04,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,57009.6
+Asus,Gaming,17.3,16,4.0,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,Nvidia,No OS / Others,53173.439999999995
+Dell,Notebook,15.6,4,2.25,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Intel,Windows,29783.52
+Dell,Notebook,15.6,16,2.32,0,0,141.21199808219862,Intel Core i7,0,2000,0,0,AMD,Windows,52746.667199999996
+MSI,Gaming,15.6,16,1.8,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,102777.12
+Dell,Ultrabook,13.3,8,1.29,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,77682.23999999999
+Asus,Gaming,17.3,64,3.58,0,1,127.33567457123111,Intel Core i7,1000,0,0,0,Nvidia,Windows,211788.0
+Dell,2 in 1 Convertible,13.3,8,1.62,1,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,42517.972799999996
+Dell,Gaming,15.6,16,3.21,0,0,282.42399616439724,Intel Core i7,256,1000,0,0,Nvidia,Windows,70809.12
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Other Intel Processor,0,0,256,0,Intel,MacOS,69264.0
+Dell,Notebook,15.6,4,2.06,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,25679.8944
+HP,Notebook,15.6,4,2.31,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,63882.72
+HP,Ultrabook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,63882.72
+HP,Notebook,13.3,8,1.49,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,58075.2
+Lenovo,Ultrabook,12.5,8,1.3,1,1,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,91294.7472
+Lenovo,Notebook,17.3,8,3.0,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,AMD,Windows,35111.52
+Lenovo,Notebook,15.6,4,2.3,0,1,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,52054.56
+MSI,Gaming,17.3,16,3.78,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,133146.72
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,28771.2
+HP,Notebook,15.6,4,2.31,0,0,141.21199808219862,Intel Core i5,0,500,0,0,Intel,Windows,50083.2
+Lenovo,Ultrabook,12.5,8,0.99,1,1,234.9767648087785,Other Intel Processor,512,0,0,0,Intel,Windows,74538.72
+Lenovo,Gaming,17.3,32,4.6,0,1,127.33567457123111,Intel Core i7,512,0,0,1000,Nvidia,Windows,172627.19999999998
+Lenovo,2 in 1 Convertible,10.1,4,0.69,1,1,224.17380907857276,Other Intel Processor,0,0,64,0,Intel,Windows,34433.2656
+HP,Ultrabook,13.3,16,1.3,0,1,331.2642361026012,Intel Core i7,512,0,0,0,Intel,Windows,109170.72
+Dell,Notebook,15.6,8,2.18,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,39960.0
+HP,Notebook,14.0,4,1.54,0,0,157.3505121487356,Intel Core i5,0,500,0,0,Intel,Windows,54931.14719999999
+HP,Workstation,15.6,8,1.9,0,0,141.21199808219862,Intel Core i7,256,0,0,0,AMD,Windows,79653.59999999999
+Lenovo,Notebook,14.0,8,1.7,0,0,157.3505121487356,Intel Core i5,180,0,0,0,Intel,Windows,63882.72
+HP,Notebook,13.3,4,1.29,0,0,276.053530085501,Other Intel Processor,0,0,32,0,Intel,No OS / Others,32767.199999999997
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,20619.36
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Linux,20965.1472
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,No OS / Others,18434.3472
+Asus,Gaming,17.3,8,2.7,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,85194.72
+Dell,Ultrabook,13.3,4,1.4,0,1,165.6321180513006,Intel Core i5,256,0,0,0,AMD,Windows,43601.688
+HP,Netbook,12.5,4,2.4,0,0,125.36742798669837,Intel Core i5,128,0,0,0,Intel,Windows,85194.72
+Acer,Notebook,15.6,8,2.4,0,0,141.21199808219862,Intel Core i5,256,1000,0,0,Nvidia,Windows,42570.72
+Dell,Notebook,15.6,8,2.36,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,Windows,34035.263999999996
+MSI,Gaming,17.3,8,2.6,0,0,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,85194.72
+HP,Notebook,15.6,4,1.96,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,26640.0
+Asus,Gaming,17.3,16,4.3,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,122490.72
+Dell,Ultrabook,12.5,4,1.5,0,0,125.36742798669837,Intel Core i3,0,500,0,0,Intel,Windows,60480.792
+Dell,Ultrabook,12.5,4,1.5,0,0,125.36742798669837,Intel Core i3,128,0,0,0,Intel,Windows,62176.1616
+Acer,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,16,0,0,0,Intel,No OS / Others,11135.52
+HP,Workstation,17.3,8,3.0,0,1,127.33567457123111,Intel Core i7,0,1000,0,0,AMD,Windows,154458.72
+Lenovo,Gaming,15.6,16,2.4,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,63882.72
+Dell,Ultrabook,12.5,8,1.5,0,0,125.36742798669837,Intel Core i5,256,0,0,0,Intel,Windows,75289.968
+MSI,Gaming,17.3,8,2.9,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,80516.20319999999
+Lenovo,2 in 1 Convertible,15.6,4,2.1,1,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,46193.759999999995
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,AMD Processor,0,1000,0,0,AMD,Windows,21205.44
+Asus,Gaming,15.6,16,2.59,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,71341.92
+HP,Notebook,13.3,8,1.16,1,0,276.053530085501,Other Intel Processor,256,0,0,0,Intel,Windows,90522.72
+Dell,Notebook,15.6,4,2.24,0,0,100.45466986113651,Intel Core i5,0,500,0,0,AMD,Windows,40980.312
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i3,128,0,0,0,Intel,Windows,22857.12
+HP,Ultrabook,13.3,8,1.16,0,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,104908.31999999999
+Lenovo,2 in 1 Convertible,10.1,4,0.69,1,1,224.17380907857276,Other Intel Processor,0,0,64,0,Intel,No OS / Others,29250.719999999998
+Dell,Ultrabook,13.3,8,1.23,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,73473.12
+Lenovo,Gaming,17.3,16,4.6,0,1,127.33567457123111,Intel Core i7,256,0,0,1000,Nvidia,Windows,146519.46719999998
+Razer,Ultrabook,12.5,8,1.25,1,0,352.4651472131677,Intel Core i7,256,0,0,0,Intel,Windows,54825.119999999995
+Toshiba,Ultrabook,13.3,16,1.05,0,0,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,118601.28
+Asus,Gaming,17.3,8,3.52,0,0,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,69929.4672
+Vero,Notebook,13.3,4,1.35,0,0,165.6321180513006,Other Intel Processor,0,0,32,0,Intel,Windows,10442.88
+HP,Notebook,13.3,8,1.16,0,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,90043.2
+HP,Notebook,14.0,8,1.43,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,80612.64
+Dell,Notebook,15.6,4,2.09,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Linux,27899.006400000002
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,23176.8
+Lenovo,2 in 1 Convertible,14.0,8,1.8,1,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,88924.31999999999
+Lenovo,2 in 1 Convertible,10.1,4,0.69,1,1,224.17380907857276,Other Intel Processor,0,0,64,0,Intel,Windows,25521.12
+HP,Ultrabook,12.5,8,1.26,0,0,125.36742798669837,Intel Core i5,256,0,0,0,Intel,Windows,100965.59999999999
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i5,128,1000,0,0,Nvidia,No OS / Others,52693.92
+HP,Gaming,17.3,8,3.35,0,1,127.33567457123111,Intel Core i5,128,1000,0,0,Nvidia,Windows,60153.119999999995
+HP,Notebook,15.6,8,2.04,0,0,100.45466986113651,Intel Core i7,0,2000,0,0,Intel,Windows,33513.119999999995
+Lenovo,2 in 1 Convertible,14.0,8,1.8,1,1,157.3505121487356,Intel Core i7,512,0,0,0,Nvidia,Windows,109244.24639999999
+Asus,Notebook,14.0,4,1.5,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,14811.84
+HP,Ultrabook,15.6,8,1.84,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,40066.56
+Acer,Notebook,15.6,4,2.23,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,32820.479999999996
+Lenovo,Notebook,15.6,16,2.5,0,0,141.21199808219862,Intel Core i7,0,0,0,1000,AMD,Windows,58554.72
+HP,Workstation,17.3,8,3.0,0,1,127.33567457123111,Intel Core i7,256,0,0,0,Nvidia,Windows,210424.032
+Dell,Notebook,15.6,8,2.5,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,AMD,Windows,41771.52
+MSI,Gaming,17.3,16,3.78,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,127818.72
+HP,Ultrabook,15.6,8,1.88,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,115709.2416
+Lenovo,2 in 1 Convertible,14.0,16,2.8,1,1,209.8006828649808,Intel Core i7,512,0,0,0,Intel,Windows,130003.2
+MSI,Gaming,15.6,8,2.4,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,60888.384
+HP,2 in 1 Convertible,13.3,8,1.48,1,0,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,86793.12
+HP,Workstation,15.6,8,2.59,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,118761.12
+HP,2 in 1 Convertible,13.3,8,1.48,1,0,220.84282406840083,Intel Core i7,256,0,0,0,Intel,Windows,95850.72
+HP,Workstation,15.6,8,2.0,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,101178.72
+HP,Ultrabook,12.5,8,1.26,0,0,176.23257360658386,Intel Core i7,256,0,0,0,Intel,Windows,122381.49599999998
+Dell,Notebook,15.6,8,2.18,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,53807.471999999994
+HP,Notebook,15.6,8,1.88,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,84129.12
+Lenovo,2 in 1 Convertible,14.0,8,1.27,1,1,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,124621.92
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,No OS / Others,18061.92
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,15824.16
+Lenovo,Notebook,15.6,8,2.32,0,0,141.21199808219862,Intel Core i5,0,1000,0,0,AMD,No OS / Others,31914.719999999998
+Dell,Gaming,15.6,8,2.62,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,63882.72
+Dell,Notebook,15.6,8,2.04,1,1,282.42399616439724,Intel Core i5,256,0,0,0,Nvidia,Windows,119916.23039999999
+HP,Notebook,15.6,4,1.91,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,25515.2592
+MSI,Gaming,17.3,16,2.7,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,79536.38399999999
+Lenovo,Ultrabook,14.0,12,1.4,0,0,157.3505121487356,Intel Core i7,512,0,0,0,Intel,Windows,122490.72
+Lenovo,Notebook,15.6,8,2.5,0,0,141.21199808219862,Intel Core i5,0,0,0,1000,AMD,Windows,42010.7472
+HP,2 in 1 Convertible,13.3,8,1.48,1,0,220.84282406840083,Intel Core i7,512,0,0,0,Intel,Windows,108744.48
+Lenovo,Ultrabook,14.0,8,1.7,0,0,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,79866.72
+MSI,Gaming,14.0,16,1.7,0,0,157.3505121487356,Intel Core i7,256,1000,0,0,Nvidia,Windows,94252.31999999999
+HP,Gaming,15.6,8,2.62,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,47898.72
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,24455.52
+HP,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,No OS / Others,25414.0272
+Dell,Gaming,15.6,8,2.62,0,0,282.42399616439724,Intel Core i7,128,1000,0,0,Nvidia,Windows,79813.44
+Lenovo,Notebook,15.6,8,1.95,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,74059.2
+Lenovo,Notebook,15.6,4,2.2,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Nvidia,Windows,24935.04
+HP,Notebook,14.0,2,1.44,0,0,111.93520355955211,Other Intel Processor,0,0,32,0,Intel,Windows,13266.72
+MSI,Gaming,15.6,8,2.2,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,44701.92
+HP,Notebook,15.6,8,1.96,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,36177.119999999995
+HP,Notebook,15.6,16,2.1,0,0,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,61751.52
+Asus,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,19660.32
+Lenovo,Notebook,15.6,4,2.1,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,No OS / Others,21205.44
+Lenovo,Notebook,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,No OS / Others,37775.52
+Asus,Notebook,14.0,4,2.0,0,0,157.3505121487356,Intel Core i3,256,0,0,0,Intel,Windows,40972.32
+Lenovo,Notebook,15.6,4,2.32,0,0,141.21199808219862,Intel Core i7,0,0,0,1000,Intel,Windows,43956.0
+Lenovo,Gaming,15.6,16,3.31,0,1,141.21199808219862,Intel Core i7,512,0,0,0,Nvidia,Windows,69530.4
+MSI,Gaming,15.6,16,1.91,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,114731.5536
+HP,Notebook,15.6,4,2.07,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,34632.0
+Lenovo,2 in 1 Convertible,14.0,8,1.36,1,1,209.8006828649808,Intel Core i5,256,0,0,0,Intel,Windows,87219.36
+Lenovo,Ultrabook,15.6,6,1.54,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Windows,44275.68
+Dell,Notebook,15.6,8,1.98,0,0,141.21199808219862,Intel Core i7,256,0,0,0,Nvidia,Linux,47686.1328
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,17742.239999999998
+HP,Notebook,15.6,6,2.18,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,42570.72
+Asus,Gaming,15.6,8,2.591,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,48431.52
+Dell,2 in 1 Convertible,15.6,16,2.09,1,0,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,62817.119999999995
+Acer,Notebook,15.6,4,2.23,0,0,141.21199808219862,Intel Core i5,256,0,0,0,Nvidia,Windows,36816.479999999996
+Dell,Ultrabook,13.3,8,1.23,1,0,276.053530085501,Intel Core i5,256,0,0,0,Intel,Linux,58554.72
+Acer,Gaming,17.3,16,4.2,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,138474.72
+Lenovo,Gaming,15.6,8,2.4,0,1,141.21199808219862,Intel Core i5,0,1000,0,0,Nvidia,Windows,43636.32
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,25840.8
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Other Intel Processor,0,0,256,0,Intel,MacOS,61964.64
+Dell,2 in 1 Convertible,13.3,8,1.6,1,1,165.6321180513006,Intel Core i5,256,0,0,0,Intel,Windows,63882.72
+HP,Notebook,15.6,12,2.21,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,70702.56
+Lenovo,Notebook,15.6,4,1.9,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,AMD,No OS / Others,19607.04
+Asus,Gaming,17.3,16,4.3,0,1,127.33567457123111,Intel Core i7,512,1000,0,0,Nvidia,Windows,114552.0
+Acer,Notebook,15.6,4,2.1,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Linux,14492.16
+MSI,Gaming,17.3,16,2.43,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,109165.392
+Dell,Notebook,15.6,4,2.3,0,0,100.45466986113651,Intel Core i3,128,0,0,0,AMD,Windows,26586.719999999998
+Lenovo,Notebook,15.6,8,2.2,0,0,100.45466986113651,Intel Core i7,0,500,0,0,Nvidia,No OS / Others,33513.119999999995
+Dell,2 in 1 Convertible,15.6,16,2.0,1,0,141.21199808219862,Intel Core i7,512,0,0,0,Intel,Windows,68464.8
+Dell,Ultrabook,13.3,16,1.2,1,0,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,142790.4
+Asus,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,62284.32
+Dell,Notebook,15.6,8,2.36,0,0,141.21199808219862,Intel Core i5,256,0,0,0,AMD,Windows,47365.92
+HP,Notebook,15.6,8,1.91,0,0,100.45466986113651,Intel Core i5,256,0,0,0,Intel,Windows,30849.12
+Lenovo,Notebook,15.6,4,2.2,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,15930.72
+Acer,Notebook,17.3,8,3.3,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,Nvidia,Windows,33513.119999999995
+Asus,Gaming,15.6,16,2.2,0,0,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,130482.72
+Apple,Ultrabook,12.0,8,0.92,0,1,226.41554716935852,Other Intel Processor,0,0,512,0,Intel,MacOS,68145.12
+Asus,Notebook,15.6,16,2.2,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,93186.72
+MSI,Gaming,17.3,16,2.43,0,1,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,103842.1872
+Dell,2 in 1 Convertible,15.6,8,2.191,1,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,Windows,53226.72
+Asus,Gaming,17.3,16,2.9,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,103842.72
+Acer,Netbook,11.6,2,1.3,0,0,135.0942111925629,Other Intel Processor,32,0,0,0,Intel,No OS / Others,9270.72
+Acer,Notebook,17.3,4,3.3,0,0,106.11306214269258,Intel Core i3,0,1000,0,0,Nvidia,Windows,31861.44
+Lenovo,Notebook,17.3,8,2.8,0,0,106.11306214269258,Intel Core i5,0,1000,0,0,Intel,No OS / Others,28717.92
+Lenovo,Gaming,15.6,8,2.6,0,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,67772.16
+Acer,2 in 1 Convertible,14.0,8,1.2,1,1,157.3505121487356,Intel Core i7,256,0,0,0,Intel,Windows,61218.72
+Lenovo,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i7,256,0,0,0,Intel,Windows,81465.12
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,78647.1408
+HP,Notebook,15.6,6,2.1,0,0,141.21199808219862,AMD Processor,0,1000,0,0,AMD,Windows,28185.12
+Dell,Ultrabook,12.5,8,1.26,1,0,176.23257360658386,Intel Core i5,256,0,0,0,Intel,Windows,91288.35359999999
+Dell,2 in 1 Convertible,15.0,4,2.08,1,0,146.86047800548656,Intel Core i3,0,500,0,0,Intel,Windows,27119.52
+Asus,Notebook,15.6,4,2.65,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,16463.52
+Dell,Ultrabook,13.3,8,1.29,1,0,276.053530085501,Intel Core i7,256,0,0,0,Intel,Windows,78694.56
+Dell,Notebook,15.6,4,2.18,0,0,100.45466986113651,Intel Core i5,0,1000,0,0,Intel,Linux,27804.7008
+Lenovo,Gaming,15.6,16,2.6,1,1,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,54825.119999999995
+MSI,Gaming,15.6,8,2.2,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,61218.72
+Lenovo,Netbook,12.5,16,1.3,1,1,176.23257360658386,Intel Core i7,512,0,0,0,Intel,Windows,87912.0
+Razer,Gaming,14.0,16,1.95,0,0,157.3505121487356,Intel Core i7,1000,0,0,0,Nvidia,Windows,186426.72
+Dell,Notebook,15.6,8,2.3,1,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,24988.852799999997
+MSI,Gaming,17.3,16,2.7,0,0,127.33567457123111,Intel Core i7,256,1000,0,0,Nvidia,Windows,85141.44
+Apple,Ultrabook,11.6,4,1.08,0,0,135.0942111925629,Intel Core i5,0,0,256,0,Intel,MacOS,51095.52
+HP,Notebook,15.6,4,2.1,0,0,141.21199808219862,Intel Core i3,0,1000,0,0,Intel,Windows,25467.84
+HP,Ultrabook,14.0,8,1.54,0,0,209.8006828649808,Intel Core i7,256,0,0,0,Intel,Windows,117119.56319999999
+Dell,Notebook,15.6,4,2.24,0,0,100.45466986113651,Intel Core i5,0,500,0,0,Intel,Windows,39267.36
+MSI,Gaming,15.6,8,2.3,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,62284.32
+Lenovo,Notebook,13.3,16,1.4,0,1,165.6321180513006,Intel Core i7,512,0,0,0,Intel,Windows,79866.72
+Lenovo,Notebook,15.6,6,2.2,0,0,141.21199808219862,AMD Processor,256,0,0,0,AMD,Windows,31838.529599999998
+Asus,Ultrabook,13.3,8,1.45,0,0,165.6321180513006,Intel Core i7,256,0,0,0,Intel,Windows,68198.4
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Linux,19276.704
+Dell,2 in 1 Convertible,17.3,16,2.77,1,0,127.33567457123111,Intel Core i7,512,0,0,0,Nvidia,Windows,95850.72
+HP,Notebook,14.0,4,1.54,0,0,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,58607.46719999999
+Asus,Gaming,15.6,16,2.5,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,85248.0
+Dell,Notebook,14.0,4,1.6,0,0,111.93520355955211,Intel Core i5,0,500,0,0,Intel,Windows,46620.0
+Asus,Gaming,15.6,16,2.34,0,1,141.21199808219862,Intel Core i7,256,1000,0,0,Nvidia,Windows,123876.0
+Lenovo,Notebook,15.6,8,2.3,0,1,141.21199808219862,Intel Core i5,256,0,0,0,Intel,No OS / Others,30529.44
+Dell,2 in 1 Convertible,13.3,8,1.24,1,0,276.053530085501,Intel Core i5,256,0,0,0,Intel,Windows,96596.64
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Linux,17262.72
+HP,Notebook,15.6,4,1.86,0,0,100.45466986113651,AMD Processor,0,500,0,0,AMD,Windows,21258.719999999998
+Lenovo,Notebook,15.6,6,2.4,0,0,141.21199808219862,Intel Core i3,128,0,0,0,Nvidia,Windows,30316.32
+Lenovo,Notebook,14.0,8,1.9,0,1,157.3505121487356,Intel Core i5,256,0,0,0,Intel,Windows,57116.159999999996
+Dell,Notebook,15.6,4,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,23655.7872
+Asus,Notebook,15.6,4,2.0,0,0,100.45466986113651,Other Intel Processor,0,1000,0,0,Intel,Windows,18061.92
+Asus,Gaming,17.3,16,4.0,0,1,127.33567457123111,Intel Core i7,128,1000,0,0,Nvidia,Windows,101232.0
+Dell,Notebook,15.6,4,2.29,0,0,100.45466986113651,Intel Core i3,0,500,0,0,Intel,Windows,26107.2
+Lenovo,Notebook,15.6,8,2.32,0,0,141.21199808219862,Intel Core i7,0,0,0,1000,AMD,Windows,47685.6
+MSI,Gaming,15.6,8,2.4,0,0,141.21199808219862,Intel Core i7,128,1000,0,0,Nvidia,Windows,65481.119999999995
+Lenovo,2 in 1 Convertible,14.0,4,1.8,1,0,157.3505121487356,Intel Core i5,128,0,0,0,Intel,Windows,44382.7728
+Asus,Ultrabook,13.3,8,1.2,0,1,165.6321180513006,Other Intel Processor,512,0,0,0,Intel,Windows,38841.119999999995
+Dell,Notebook,15.6,6,2.3,0,0,100.45466986113651,Intel Core i3,0,1000,0,0,Intel,Windows,24455.52
+Acer,Notebook,15.6,4,2.4,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Linux,15397.92
+Dell,Notebook,15.6,2,2.2,0,0,100.45466986113651,Other Intel Processor,0,500,0,0,Intel,Windows,20193.12
+Lenovo,Notebook,15.6,8,2.6,0,1,141.21199808219862,Intel Core i7,0,1000,0,0,Nvidia,Windows,47898.72
+HP,Notebook,15.6,6,2.04,0,0,141.21199808219862,AMD Processor,0,0,0,1000,AMD,Windows,29303.4672
+Dell,Notebook,15.6,8,2.3,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,AMD,Linux,42943.1472
+HP,Netbook,11.6,2,1.17,0,0,135.0942111925629,Other Intel Processor,0,0,32,0,Intel,Windows,11135.52
+Asus,Notebook,15.6,4,2.2,0,0,100.45466986113651,Intel Core i7,0,500,0,0,Nvidia,Windows,38378.6496
+Lenovo,2 in 1 Convertible,14.0,4,1.8,1,1,157.3505121487356,Intel Core i7,128,0,0,0,Intel,Windows,33992.64
+Lenovo,2 in 1 Convertible,13.3,16,1.3,1,1,276.053530085501,Intel Core i7,512,0,0,0,Intel,Windows,79866.72
+Lenovo,Notebook,14.0,2,1.5,0,0,111.93520355955211,Other Intel Processor,0,0,64,0,Intel,Windows,12201.119999999999
+HP,Notebook,15.6,6,2.19,0,0,100.45466986113651,Intel Core i7,0,1000,0,0,AMD,Windows,40705.92
